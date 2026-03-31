@@ -1,0 +1,29 @@
+data_summary:
+  title: "{{STUDY_TITLE}} Data Summary"
+  study_slug: "{{STUDY_SLUG}}"
+  sample:
+    total_respondents: null
+    qualified_respondents: null
+    markets: []
+    weighting_applied: null
+    notes: >
+      Describe the quantitative sample and any important caveats.
+  topline_metrics:
+    - metric_id: null
+      label: null
+      value: null
+      unit: null
+      population: null
+      notes: >
+        Record how the metric should be interpreted.
+  cuts:
+    - cut_id: null
+      variable: null
+      summary: >
+        Summarize the segment or variable cut.
+      notes: >
+        Record sample-size or interpretation concerns here.
+  caveats:
+    - null
+  notes: >
+    Use notes for weighting, missing-data, or export caveats.

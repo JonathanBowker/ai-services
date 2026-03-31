@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Data Summary",
+  "type": "object",
+  "required": ["data_summary"],
+  "properties": {
+    "data_summary": {
+      "type": "object",
+      "required": ["title", "study_slug", "sample", "topline_metrics", "cuts", "caveats", "notes"],
+      "properties": {
+        "title": { "type": "string" },
+        "study_slug": { "type": "string" },
+        "sample": { "type": "object" },
+        "topline_metrics": {
+          "type": "array",
+          "items": { "type": "object" }
+        },
+        "cuts": {
+          "type": "array",
+          "items": { "type": "object" }
+        },
+        "caveats": {
+          "type": "array"
+        },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

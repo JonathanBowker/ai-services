@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-03-31T09:00:37Z",
+  "checks_performed": [
+    {
+      "details": {
+        "missing_paths": []
+      },
+      "evidence": [
+        "/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder"
+      ],
+      "name": "repo_structure_and_required_paths",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "invalid_markdown_files": []
+      },
+      "evidence": [
+        "README.md",
+        "AGENTS.md",
+        "docs/index.md"
+      ],
+      "name": "documentation_front_matter",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 1,
+        "output_preview": "test_sample_json_brief_runs_end_to_end (test_orchestrator.OrchestratorTests) ... ok\ntest_sample_yaml_brief_runs_end_to_end (test_orchestrator.OrchestratorTests) ... ok\ntest_compliance_mirror_matches_canonical_latest (test_repo_contracts.RepoContractTests) ... ERROR\ntest_expected_paths_exist (test_repo_contracts.RepoContractTests) ... ok\n\n======================================================================\nERROR: test_compliance_mirror_matches_canonical_latest (test_repo_contracts.RepoContractTests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/tests/test_repo_contracts.py\", line 79, in test_compliance_mirror_matches_canonical_latest\n    self.assertEqual(root_mirror[\"repo\"], \"svc-brand-concept-builder\")\nKeyError: 'repo'\n\n----------------------------------------------------------------------\nRan 4 tests in 0.011s\n\nFAILED (errors=1)\n"
+      },
+      "evidence": [
+        "python3 -m unittest discover -s 50-operating-model-services/svc-brand-concept-builder/tests -v"
+      ],
+      "name": "automated_verification_suite",
+      "status": "failed"
+    },
+    {
+      "details": {
+        "exit_code": 0,
+        "output_preview": "Run complete: compliance-cron\nManifest: /Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/runs/manifests/run-compliance-cron.json\nPackage JSON: /Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/runs/outputs/compliance-cron/concept_package.json\nPackage Markdown: /Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/runs/outputs/compliance-cron/concept_package.md\nLog: /Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/runs/logs/compliance-cron/pipeline.log\n"
+      },
+      "evidence": [
+        "cd 50-operating-model-services/svc-brand-concept-builder && python3 scripts/run_brand_concept_builder.py --brief examples/briefs/sample_brand_brief.json --run-id compliance-cron"
+      ],
+      "name": "operator_smoke_run_1",
+      "status": "passed"
+    }
+  ],
+  "evidence_paths": [
+    "compliance.latest.json",
+    "runs/manifests/compliance.latest.json",
+    "runs/manifests/compliance-2026-03-31T09-00-37Z.json"
+  ],
+  "exceptions_or_known_gaps": [],
+  "notes": [],
+  "overall_status": "non_compliant",
+  "performer": "codex-local",
+  "repo_name": "svc-brand-concept-builder",
+  "scope_status": "local-cron-smoke"
+}

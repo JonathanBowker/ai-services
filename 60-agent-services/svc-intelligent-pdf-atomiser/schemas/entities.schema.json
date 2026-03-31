@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "required": [
+    "document_id",
+    "domain",
+    "entity_count",
+    "entities"
+  ],
+  "properties": {
+    "document_id": { "type": "string" },
+    "domain": { "type": "string" },
+    "entity_count": { "type": "integer" },
+    "linked_ontology": { "type": "string" },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "entity_id",
+          "entity_type",
+          "entity_name",
+          "domain",
+          "page_number",
+          "section_slug",
+          "evidence_text",
+          "attributes",
+          "confidence",
+          "confidence_band",
+          "extractor"
+        ],
+        "properties": {
+          "entity_id": { "type": "string" },
+          "entity_type": { "type": "string" },
+          "entity_name": { "type": "string" },
+          "domain": { "type": "string" },
+          "page_number": { "type": "integer" },
+          "section_slug": { "type": "string" },
+          "evidence_text": { "type": "string" },
+          "attributes": { "type": "object" },
+          "confidence": { "type": "number" },
+          "confidence_band": { "type": "string" },
+          "extractor": { "type": "string" },
+          "linked_ontology": { "type": "string" },
+          "linked_class": { "type": "string" },
+          "linked_property": { "type": "string" }
+        }
+      }
+    }
+  }
+}

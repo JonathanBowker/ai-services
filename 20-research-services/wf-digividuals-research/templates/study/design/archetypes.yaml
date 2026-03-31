@@ -1,0 +1,15 @@
+archetypes:
+  - name: Example archetype
+    priority: high
+    audience_type: primary
+    reason: >
+      Explain why this archetype matters to the study and what it helps clarify.
+    criteria:
+      - Add the defining criteria that separate this archetype from others.
+    goals:
+      - Add the core goals, jobs, or outcomes associated with this archetype.
+    data_points:
+      - Add the signals or variables needed to identify and study this archetype.
+    number_of_interviews: null
+    notes: >
+      Note uncertainty, overlap with other archetypes, or open recruitment questions.

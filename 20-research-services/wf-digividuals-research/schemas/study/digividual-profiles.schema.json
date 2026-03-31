@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Digividual Profiles",
+  "type": "object",
+  "required": ["digividual_profiles"],
+  "properties": {
+    "digividual_profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["full_name", "demographics", "attributes", "personality_traits", "notes"],
+        "properties": {
+          "full_name": { "type": "string" },
+          "demographics": { "type": "object" },
+          "attributes": { "type": "object" },
+          "personality_traits": {
+            "type": "object",
+            "required": [
+              "openness_to_experience",
+              "conscientiousness",
+              "extraversion",
+              "agreeableness",
+              "neuroticism"
+            ],
+            "properties": {
+              "openness_to_experience": { "anyOf": [{ "type": "integer" }, { "type": "null" }] },
+              "conscientiousness": { "anyOf": [{ "type": "integer" }, { "type": "null" }] },
+              "extraversion": { "anyOf": [{ "type": "integer" }, { "type": "null" }] },
+              "agreeableness": { "anyOf": [{ "type": "integer" }, { "type": "null" }] },
+              "neuroticism": { "anyOf": [{ "type": "integer" }, { "type": "null" }] }
+            },
+            "additionalProperties": false
+          },
+          "notes": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}

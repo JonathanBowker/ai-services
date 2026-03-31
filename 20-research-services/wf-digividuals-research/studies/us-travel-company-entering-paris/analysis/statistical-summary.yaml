@@ -1,0 +1,16 @@
+statistical_summary:
+  sample:
+    total_respondents: null
+    qualified_respondents: null
+    weighting_applied: null
+    notes: >
+      Describe the effective sample and any caveats around collection or weighting.
+  metrics:
+    - metric_id: null
+      label: null
+      population: null
+      statistic: null
+      value: null
+      unit: null
+      notes: >
+        Record the metric definition, treatment decisions, and any interpretation caveats.

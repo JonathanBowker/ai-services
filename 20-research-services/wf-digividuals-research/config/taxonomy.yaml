@@ -1,0 +1,22 @@
+taxonomy:
+  research_modes:
+    - qual
+    - quant
+    - mixed-methods
+  audience_types:
+    - primary
+    - secondary
+    - edge-case
+  study_statuses:
+    - draft
+    - active
+    - paused
+    - complete
+    - archived
+  evidence_types:
+    - transcript
+    - note
+    - screenshot
+    - recording
+    - survey-response
+    - tabulation

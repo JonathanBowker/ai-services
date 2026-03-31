@@ -1,0 +1,4 @@
+Sample BIQ for compliance smoke run.
+Third parties: local distributors
+Compliance capability: founder-led with external counsel
+Policies uploaded: none

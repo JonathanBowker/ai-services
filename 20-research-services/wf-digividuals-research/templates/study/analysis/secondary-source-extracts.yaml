@@ -1,0 +1,18 @@
+secondary_source_extracts:
+  - extract_id: null
+    source_id: null
+    claim_type: null
+    topic: null
+    claim_summary: >
+      Restate the source claim in your own words.
+    source_excerpt: >
+      Add a short compliant excerpt or paraphrased description of the source material.
+    evidence_strength: null
+    applicability: >
+      Explain how this claim applies to the study context.
+    limitations: >
+      Explain where the claim should not be overextended.
+    linked_artifacts:
+      - null
+    notes: >
+      Record uncertainty, interpretation choices, or unresolved questions.

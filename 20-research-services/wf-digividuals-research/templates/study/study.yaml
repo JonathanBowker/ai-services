@@ -1,0 +1,10 @@
+study:
+  slug: "{{STUDY_SLUG}}"
+  title: "{{STUDY_TITLE}}"
+  status: draft
+  created_on: "{{CREATED_ON}}"
+  market: null
+  locale: null
+  tags: []
+  notes: >
+    Capture study-level context, provenance, and any uncertainty that applies across the study.

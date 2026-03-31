@@ -1,0 +1,24 @@
+{
+  "enabled": true,
+  "categorisation_enabled": true,
+  "entity_extraction_enabled": true,
+  "api_key_env": "OPENAI_API_KEY",
+  "model": "gpt-5",
+  "categorisation_model": "gpt-5-mini",
+  "entity_extraction_model": "gpt-5-mini",
+  "categorisation_refine_types": ["general-document", "report"],
+  "categorisation_max_input_chars": 12000,
+  "categorisation_max_output_tokens": 1200,
+  "entity_extraction_max_input_chars": 16000,
+  "entity_extraction_max_output_tokens": 2200,
+  "entity_extraction_retry_max_output_tokens": 6000,
+  "max_output_tokens": 8000,
+  "retry_max_output_tokens": 16000,
+  "max_support_text_chars": 4000,
+  "pricing": {
+    "input_per_million_usd": 2.5,
+    "cached_input_per_million_usd": 0.25,
+    "output_per_million_usd": 15.0
+  },
+  "timeout_seconds": 120
+}

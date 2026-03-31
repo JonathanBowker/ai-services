@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+60-agent-services/svc-intelligent-pdf-parser/workflows/workspace/
+60-agent-services/svc-intelligent-pdf-parser/workflows/outputs/

@@ -1,0 +1,7 @@
+locales:
+  - code: en-GB
+    language: English
+    region: United Kingdom
+  - code: en-US
+    language: English
+    region: United States

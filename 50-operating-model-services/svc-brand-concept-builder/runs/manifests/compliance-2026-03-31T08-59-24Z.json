@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-03-31T08:59:24Z",
+  "checks_performed": [
+    {
+      "details": {
+        "missing_paths": []
+      },
+      "evidence": [
+        "/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder"
+      ],
+      "name": "repo_structure_and_required_paths",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "invalid_markdown_files": []
+      },
+      "evidence": [
+        "README.md",
+        "AGENTS.md",
+        "docs/index.md"
+      ],
+      "name": "documentation_front_matter",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 0,
+        "output_preview": "test_sample_json_brief_runs_end_to_end (test_orchestrator.OrchestratorTests) ... ok\ntest_sample_yaml_brief_runs_end_to_end (test_orchestrator.OrchestratorTests) ... ok\ntest_compliance_mirror_matches_canonical_latest (test_repo_contracts.RepoContractTests) ... ok\ntest_expected_paths_exist (test_repo_contracts.RepoContractTests) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.011s\n\nOK\n"
+      },
+      "evidence": [
+        "python3 -m unittest discover -s 50-operating-model-services/svc-brand-concept-builder/tests -v"
+      ],
+      "name": "automated_verification_suite",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 1,
+        "output_preview": "Traceback (most recent call last):\n  File \"/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/service/models/brief.py\", line 91, in _load_payload\n    raw_text = brief_path.read_text(encoding=\"utf-8\")\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1256, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1242, in open\n    return io.open(self, mode, buffering, encoding, errors, newline,\n  File \"/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1110, in _opener\n    return self._accessor.open(self, flags, mode)\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/50-operating-model-services/svc-brand-concept-builder/examples/briefs/sample_brand_brief.json'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/scripts/run_brand_concept_builder.py\", line 76, in <module>\n    raise SystemExit(main())\n  File \"/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/scripts/run_brand_concept_builder.py\", line 65, in main\n    result = orchestrator.run(brief_path=brief_path, run_id=args.run_id)\n  File \"/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/service/workflows/orchestrator.py\", line 123, in run\n    brief = load_brief(brief_path)\n  File \"/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/service/models/brief.py\", line 118, in load_brief\n    payload = _load_payload(brief_path)\n  File \"/Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/service/models/brief.py\", line 93, in _load_payload\n    raise ValueError(f\"Could not read brief file: {brief_path}\") from exc\nValueError: Could not read brief file: /Users/jbb/AI-Services/50-operating-model-services/svc-brand-concept-builder/50-operating-model-services/svc-brand-concept-builder/examples/briefs/sample_brand_brief.json\n"
+      },
+      "evidence": [
+        "python3 50-operating-model-services/svc-brand-concept-builder/scripts/run_brand_concept_builder.py --brief 50-operating-model-services/svc-brand-concept-builder/examples/briefs/sample_brand_brief.json --run-id compliance-cron"
+      ],
+      "name": "operator_smoke_run_1",
+      "status": "failed"
+    }
+  ],
+  "evidence_paths": [
+    "compliance.latest.json",
+    "runs/manifests/compliance.latest.json",
+    "runs/manifests/compliance-2026-03-31T08-59-24Z.json"
+  ],
+  "exceptions_or_known_gaps": [],
+  "notes": [],
+  "overall_status": "non_compliant",
+  "performer": "codex-local",
+  "repo_name": "svc-brand-concept-builder",
+  "scope_status": "local-cron-smoke"
+}

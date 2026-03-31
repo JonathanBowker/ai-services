@@ -1,0 +1,9 @@
+markets:
+  - code: uk
+    name: United Kingdom
+    notes: >
+      Shared market reference for studies that target UK participants or consumers.
+  - code: us
+    name: United States
+    notes: >
+      Shared market reference for studies that target US participants or consumers.

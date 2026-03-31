@@ -1,0 +1,99 @@
+name: Reusable Repo Compliance
+
+on:
+  workflow_call:
+    inputs:
+      repo_name:
+        required: false
+        type: string
+      repo_path:
+        required: true
+        type: string
+      python_version:
+        required: false
+        type: string
+        default: "3.11"
+      install_command:
+        required: false
+        type: string
+        default: ""
+      verification_command:
+        required: true
+        type: string
+      smoke_commands:
+        required: false
+        type: string
+        default: ""
+      performer:
+        required: false
+        type: string
+        default: "github-actions"
+      scope_status:
+        required: false
+        type: string
+        default: "scheduled-compliance"
+      required_paths:
+        required: false
+        type: string
+        default: ""
+
+jobs:
+  compliance:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ inputs.python_version }}
+
+      - name: Install repo dependencies
+        if: ${{ inputs.install_command != '' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          ${{ inputs.install_command }}
+
+      - name: Run repo compliance refresh
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=(
+            --repo-path "${{ inputs.repo_path }}"
+            --verification-command "${{ inputs.verification_command }}"
+            --performer "${{ inputs.performer }}"
+            --scope-status "${{ inputs.scope_status }}"
+          )
+          if [[ -n "${{ inputs.repo_name }}" ]]; then
+            args+=(--repo-name "${{ inputs.repo_name }}")
+          fi
+          if [[ -n "${{ inputs.smoke_commands }}" ]]; then
+            while IFS= read -r line; do
+              if [[ -n "$line" ]]; then
+                args+=(--smoke-command "$line")
+              fi
+            done <<< "${{ inputs.smoke_commands }}"
+          fi
+          if [[ -n "${{ inputs.required_paths }}" ]]; then
+            while IFS= read -r line; do
+              if [[ -n "$line" ]]; then
+                args+=(--required-path "$line")
+              fi
+            done <<< "${{ inputs.required_paths }}"
+          fi
+          python3 scripts/compliance/run_repo_compliance.py "${args[@]}"
+
+      - name: Upload compliance artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: compliance-${{ inputs.repo_name }}
+          if-no-files-found: warn
+          path: |
+            ${{ inputs.repo_path }}/compliance.latest.json
+            ${{ inputs.repo_path }}/runs/manifests/compliance.latest.json
+            ${{ inputs.repo_path }}/runs/manifests/compliance-*.json
+            ${{ inputs.repo_path }}/runs/logs/

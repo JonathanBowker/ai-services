@@ -1,0 +1,29 @@
+{
+  "repo": "wf-digividuals-research",
+  "checked_at": "2026-03-27T20:06:45Z",
+  "performed_by": "codex",
+  "scope": "repo_governance_alignment",
+  "overall_status": "pass",
+  "checks": {
+    "readme_and_agents_updated": "pass",
+    "durable_markdown_front_matter": "pass",
+    "script_docstrings": "pass",
+    "requirements_manifest_present": "pass",
+    "compliance_manifest_pattern": "pass",
+    "repo_tests": "pass"
+  },
+  "exceptions": [
+    "Study-specific working markdown under studies/* and copy-oriented markdown templates under templates/study/*.md are governed by the local AGENTS.md exemptions rather than universal front matter."
+  ],
+  "evidence": {
+    "test_command": "python3 -m unittest discover -s 20-research-services/wf-digividuals-research/tests -v",
+    "governed_paths": [
+      "README.md",
+      "AGENTS.md",
+      "docs/README.md",
+      "requirements.txt",
+      "runs/manifests/compliance.latest.json",
+      "runs/manifests/compliance-2026-03-27T20-06-45Z.json"
+    ]
+  }
+}

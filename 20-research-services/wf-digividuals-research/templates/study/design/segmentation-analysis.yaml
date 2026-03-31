@@ -1,0 +1,10 @@
+segmentation_analysis:
+  title: "{{STUDY_TITLE}} Segmentation Analysis"
+  approach: >
+    Describe how the audience should be segmented and why this approach fits the study.
+  audience: >
+    Restate the audience in segmentation terms without turning segments into participants.
+  justification: >
+    Explain the rationale for the segmentation approach and the expected analytical value.
+  considerations:
+    - Note recruitment or interpretive risks that could weaken segmentation quality.

@@ -1,0 +1,7 @@
+codebook:
+  - variable_name: respondent_id
+    label: Respondent identifier
+    type: identifier
+    allowed_values: null
+    notes: >
+      Use this file to define quantitative variables, labels, and coding assumptions.

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Secondary Source Extracts",
+  "type": "object",
+  "required": ["secondary_source_extracts"],
+  "properties": {
+    "secondary_source_extracts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "extract_id",
+          "source_id",
+          "claim_type",
+          "topic",
+          "claim_summary",
+          "source_excerpt",
+          "evidence_strength",
+          "applicability",
+          "limitations",
+          "linked_artifacts",
+          "notes"
+        ],
+        "properties": {
+          "extract_id": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "source_id": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "claim_type": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "topic": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "claim_summary": { "type": "string" },
+          "source_excerpt": { "type": "string" },
+          "evidence_strength": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "applicability": { "type": "string" },
+          "limitations": { "type": "string" },
+          "linked_artifacts": { "type": "array" },
+          "notes": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}

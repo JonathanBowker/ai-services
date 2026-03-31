@@ -1,0 +1,19 @@
+secondary_source_register:
+  - source_id: null
+    title: null
+    organization: null
+    publication_date: null
+    source_type: null
+    access_type: public
+    audience_or_scope: >
+      Describe who or what the source covers.
+    methodology_summary: >
+      Summarize the source method, sample, and known limitations.
+    relevance: >
+      Explain why this source matters to the study.
+    study_applicability: >
+      Explain what the source can and cannot support for this study.
+    url: null
+    file_ref: null
+    notes: >
+      Use notes for uncertainty, recency issues, or caveats in interpretation.

@@ -1,0 +1,89 @@
+report:
+  title: "{{STUDY_TITLE}} Report"
+  study_slug: "{{STUDY_SLUG}}"
+  research_mode: mixed-methods
+  scope:
+    objective: >
+      State the study objective and what decisions this report is intended to support.
+    audience: >
+      Describe the audience or respondent base covered by the report.
+    markets: []
+    timeframe: null
+    notes: >
+      Record any scope constraints, reconstruction, or uncertainty here.
+  methodology:
+    design_summary: >
+      Summarize the qualitative, quantitative, or mixed-methods design.
+    qualitative:
+      interviews_completed: null
+      evidence_sources: []
+      notes: >
+        Describe the qualitative fieldwork base and any gaps.
+    quantitative:
+      respondents_total: null
+      weighting_applied: null
+      instrument: null
+      notes: >
+        Describe the quantitative fieldwork base and any caveats.
+  sample:
+    segments:
+      - name: null
+        description: null
+        count: null
+        notes: null
+    notes: >
+      Summarize how the achieved sample should be interpreted.
+  evidence_summary:
+    qualitative:
+      themes:
+        - null
+      quote_refs:
+        - null
+      notes: >
+        Summarize the relevant qualitative evidence base.
+    quantitative:
+      metrics:
+        - null
+      table_refs:
+        - null
+      notes: >
+        Summarize the relevant quantitative evidence base.
+  findings:
+    - finding_id: null
+      title: null
+      statement: >
+        State the observed finding clearly.
+      evidence_refs:
+        - null
+      interpretation: >
+        Explain what the evidence suggests without overstating certainty.
+      notes: >
+        Record caveats, ambiguity, or contradictory evidence.
+  insights:
+    - insight_id: null
+      statement: >
+        State the supported synthesis or implication.
+      evidence_refs:
+        - null
+      confidence: null
+      notes: >
+        Record why this insight should be treated cautiously, if applicable.
+  recommendations:
+    - recommendation_id: null
+      action: >
+        State the recommended action.
+      rationale: >
+        Explain why this action follows from the findings and insights.
+      priority: null
+      owner: null
+      notes: >
+        Record dependencies, scope limits, or sequencing assumptions.
+  limitations:
+    - null
+  appendix:
+    source_artifacts:
+      - null
+    notes: >
+      Record supporting references, exports, or bundle notes here.
+  notes: >
+    Use notes for report-level uncertainty, provenance, and unresolved questions.

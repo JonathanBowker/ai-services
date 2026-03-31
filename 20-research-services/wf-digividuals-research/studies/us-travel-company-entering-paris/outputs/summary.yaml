@@ -1,0 +1,26 @@
+summary:
+  title: "US Travel Company Entering Paris Summary"
+  study_slug: "us-travel-company-entering-paris"
+  scope:
+    objective: >
+      State the study objective in concise terms.
+    audience: >
+      Describe the audience or participant base covered by this summary.
+    evidence_base: >
+      Summarize the evidence base used for this summary.
+    notes: >
+      Record uncertainty, scope limits, or reconstruction here.
+  key_findings:
+    - finding_id: null
+      statement: >
+        State a concise supported finding.
+      evidence_refs:
+        - null
+      notes: >
+        Record caveats or ambiguity here.
+  limitations:
+    - null
+  next_steps:
+    - null
+  notes: >
+    Use notes for summary-level provenance and unresolved questions.

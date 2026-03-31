@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cross Tabs",
+  "type": "object",
+  "required": ["cross_tabs"],
+  "properties": {
+    "cross_tabs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["table_id", "rows_variable", "columns_variable", "sample_size", "cells", "notes"],
+        "properties": {
+          "table_id": {
+            "anyOf": [
+              { "type": "string" },
+              { "type": "null" }
+            ]
+          },
+          "rows_variable": {
+            "anyOf": [
+              { "type": "string" },
+              { "type": "null" }
+            ]
+          },
+          "columns_variable": {
+            "anyOf": [
+              { "type": "string" },
+              { "type": "null" }
+            ]
+          },
+          "sample_size": {
+            "anyOf": [
+              { "type": "integer" },
+              { "type": "null" }
+            ]
+          },
+          "cells": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["row_value", "column_value", "value", "unit"],
+              "properties": {
+                "row_value": {},
+                "column_value": {},
+                "value": {},
+                "unit": {
+                  "anyOf": [
+                    { "type": "string" },
+                    { "type": "null" }
+                  ]
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "notes": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}

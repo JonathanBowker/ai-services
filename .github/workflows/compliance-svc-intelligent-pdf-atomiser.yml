@@ -1,0 +1,19 @@
+name: Compliance - svc-intelligent-pdf-atomiser
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 5 * * 1"
+
+jobs:
+  compliance:
+    uses: ./.github/workflows/reusable-repo-compliance.yml
+    with:
+      repo_name: svc-intelligent-pdf-atomiser
+      repo_path: 60-agent-services/svc-intelligent-pdf-atomiser
+      install_command: python3 -m pip install -r 60-agent-services/svc-intelligent-pdf-atomiser/requirements.txt
+      verification_command: python3 -m unittest discover -s 60-agent-services/svc-intelligent-pdf-atomiser/tests -v
+      smoke_commands: |
+        cd 60-agent-services/svc-intelligent-pdf-atomiser && python3 scripts/run_pdf_workflow.py --input examples/2024-Report-to-the-Nations.pdf --job-id compliance-cron --end-stage 1 --verbose
+      performer: github-actions
+      scope_status: scheduled-compliance

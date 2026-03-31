@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "required": [
+    "document_id",
+    "primary_type",
+    "sub_categories",
+    "document_title",
+    "issuing_body",
+    "detected_sections",
+    "confidence"
+  ],
+  "properties": {
+    "document_id": { "type": "string" },
+    "primary_type": { "type": "string" },
+    "sub_categories": { "type": "array" },
+    "document_title": { "type": "string" },
+    "issuing_body": { "type": "string" },
+    "detected_sections": { "type": "array" },
+    "confidence": { "type": "number" }
+  }
+}

@@ -1,0 +1,21 @@
+digividual_profiles:
+  - full_name: Example Digividual
+    demographics:
+      age_range: null
+      location: null
+      occupation: null
+      household: null
+    attributes:
+      life_stage: null
+      motivations: []
+      behaviors: []
+      constraints: []
+      channels: []
+    personality_traits:
+      openness_to_experience: null
+      conscientiousness: null
+      extraversion: null
+      agreeableness: null
+      neuroticism: null
+    notes: >
+      Use notes to flag uncertainty, reconstruction, or deliberately synthetic assumptions.

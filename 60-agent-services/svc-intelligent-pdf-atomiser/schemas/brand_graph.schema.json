@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "required": [
+    "@context",
+    "@graph"
+  ],
+  "properties": {
+    "@context": {
+      "type": "object"
+    },
+    "@graph": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

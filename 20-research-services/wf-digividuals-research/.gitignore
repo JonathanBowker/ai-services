@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+*.json
+!schemas/**/*.json
+!compliance.latest.json
+!runs/manifests/*.json
+runs/checkpoints/*
+!runs/checkpoints/.gitkeep
+runs/logs/*
+!runs/logs/.gitkeep
+runs/outputs/*
+!runs/outputs/.gitkeep

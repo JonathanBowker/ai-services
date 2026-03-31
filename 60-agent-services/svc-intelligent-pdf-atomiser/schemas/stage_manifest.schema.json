@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "stage_number",
+    "stage_name",
+    "status",
+    "job_id",
+    "document_id",
+    "input_pdf",
+    "finished_at",
+    "output_files",
+    "warnings",
+    "errors",
+    "metrics",
+    "data"
+  ],
+  "properties": {
+    "stage_number": { "type": "integer" },
+    "stage_name": { "type": "string" },
+    "status": { "type": "string" },
+    "job_id": { "type": "string" },
+    "document_id": { "type": "string" },
+    "input_pdf": { "type": "string" },
+    "finished_at": { "type": "string" },
+    "output_files": { "type": "array" },
+    "warnings": { "type": "array" },
+    "errors": { "type": "array" },
+    "metrics": { "type": "object" },
+    "data": { "type": "object" }
+  }
+}

@@ -1,0 +1,18 @@
+name: Compliance - svc-contextual-risk-assessor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * 1"
+
+jobs:
+  compliance:
+    uses: ./.github/workflows/reusable-repo-compliance.yml
+    with:
+      repo_name: svc-contextual-risk-assessor
+      repo_path: 60-agent-services/svc-contextual-risk-assessor
+      verification_command: python3 -m unittest discover -s 60-agent-services/svc-contextual-risk-assessor/tests -v
+      smoke_commands: |
+        cd 60-agent-services/svc-contextual-risk-assessor && python3 scripts/run_assessment.py --assessment-id compliance-cron --company-name "Compliance Cron" --input-dir data/inputs/compliance-smoke --verbose
+      performer: github-actions
+      scope_status: scheduled-compliance

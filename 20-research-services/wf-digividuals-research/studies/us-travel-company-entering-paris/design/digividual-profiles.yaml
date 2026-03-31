@@ -1,0 +1,1241 @@
+digividual_profiles:
+  - full_name: Emma Whitfield
+    demographics:
+      age_range: 30-34
+      location: Chicago, Illinois
+      occupation: Brand marketing manager
+      household: Lives with partner, no children
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: Established urban professional planning a first Paris vacation
+      motivations:
+        - Wants a classic first Paris trip without missing iconic experiences.
+        - Seeks a trusted source to reduce planning uncertainty.
+      behaviors:
+        - Saves travel inspiration on Instagram and TikTok.
+        - Reads itinerary blogs but struggles to turn them into a real plan.
+      constraints:
+        - Limited time to compare neighborhoods and logistics.
+        - Worried about booking an inconvenient hotel location.
+      channels:
+        - Instagram
+        - Google Search
+        - Travel newsletters
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 4
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Represents a
+      first-time Paris planner who needs guidance and destination confidence.
+  - full_name: Jason Miller
+    demographics:
+      age_range: 35-39
+      location: Columbus, Ohio
+      occupation: Software implementation lead
+      household: Married, one young child
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: Busy parent planning a milestone family Europe trip
+      motivations:
+        - Wants Paris to feel memorable and manageable for the whole family.
+        - Prefers a provider that narrows choices and reduces planning load.
+      behaviors:
+        - Searches for family-friendly Paris itineraries late at night.
+        - Compares package options before reading long-form reviews.
+      constraints:
+        - Needs predictable logistics around flights and hotel location.
+        - Has limited planning time because of work and parenting.
+      channels:
+        - Google Search
+        - YouTube
+        - Reddit
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 5
+      extraversion: 2
+      agreeableness: 4
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Shows how family
+      logistics can intensify the desire for trusted planning support.
+  - full_name: Olivia Brooks
+    demographics:
+      age_range: 27-31
+      location: Austin, Texas
+      occupation: UX designer
+      household: Lives with partner, no children
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: Dual-income couple planning a first international city break
+      motivations:
+        - Wants a trip that feels stylish, smooth, and culturally rich.
+        - Looks for a curated starting point instead of endless open-ended research.
+      behaviors:
+        - Builds Pinterest boards and keeps a long list of saved restaurants.
+        - Gets overwhelmed when trying to decide where to stay and in what order to book activities.
+      constraints:
+        - Hesitates when pricing is opaque.
+        - Needs help deciding which experiences are actually worth pre-booking.
+      channels:
+        - Pinterest
+        - Instagram
+        - Boutique travel blogs
+    personality_traits:
+      openness_to_experience: 5
+      conscientiousness: 3
+      extraversion: 3
+      agreeableness: 4
+      neuroticism: 4
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Reflects aspiration
+      mixed with planning overload.
+  - full_name: Marcus Reed
+    demographics:
+      age_range: 41-45
+      location: Atlanta, Georgia
+      occupation: Sales director
+      household: Married, two teenagers
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: High-income family planner coordinating a major summer trip
+      motivations:
+        - Wants to avoid rookie mistakes on a first Paris trip.
+        - Prefers a concise expert recommendation set over open-ended choice.
+      behaviors:
+        - Researches flights and hotels first, then looks for itinerary help.
+        - Pays attention to customer testimonials and trust badges.
+      constraints:
+        - Scheduling around school calendars narrows options.
+        - Concerned about wasting spend on poor-fit experiences.
+      channels:
+        - Google Search
+        - Email newsletters
+        - Review sites
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 5
+      extraversion: 3
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Illustrates a
+      confidence-seeking planner with higher spending power.
+  - full_name: Hannah Powell
+    demographics:
+      age_range: 24-28
+      location: Denver, Colorado
+      occupation: High school teacher
+      household: Lives with roommate
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: Early-career traveler saving up for a dream Paris trip
+      motivations:
+        - Wants the trip to feel once-in-a-lifetime despite a moderate budget.
+        - Seeks an easy way to identify the essentials without overbuying.
+      behaviors:
+        - Consumes creator itineraries and travel hacks.
+        - Keeps spreadsheets of prices and possible travel dates.
+      constraints:
+        - Strict total budget.
+        - Needs confidence that guided help is worth paying for.
+      channels:
+        - TikTok
+        - YouTube
+        - Budget travel blogs
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 4
+      extraversion: 4
+      agreeableness: 4
+      neuroticism: 4
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Captures a traveler
+      who needs guidance but still scrutinizes value carefully.
+  - full_name: Rachel Kim
+    demographics:
+      age_range: 32-36
+      location: Seattle, Washington
+      occupation: Product manager
+      household: Married, no children
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: Time-poor professional planning a celebratory Europe vacation
+      motivations:
+        - Wants a polished Paris plan without sinking time into logistics.
+        - Needs confidence around neighborhood, dining, and activity sequencing.
+      behaviors:
+        - Starts with broad online research then looks for someone to simplify it.
+        - Prefers clear comparison tables and sample itineraries.
+      constraints:
+        - Work schedule makes detailed trip planning hard.
+        - Distrusts overly generic package language.
+      channels:
+        - Google Search
+        - Product review sites
+        - Email
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 5
+      extraversion: 2
+      agreeableness: 4
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Highlights demand
+      for clarity, comparison, and efficient decision support.
+  - full_name: Tyler Nguyen
+    demographics:
+      age_range: 29-33
+      location: San Jose, California
+      occupation: Data analyst
+      household: Lives with partner
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: Analytical planner booking a first Paris trip with a partner
+      motivations:
+        - Wants to make a smart, well-informed booking decision.
+        - Prefers credible local guidance over generic influencer content.
+      behaviors:
+        - Cross-checks pricing and map locations before committing.
+        - Reads detailed FAQs to reduce uncertainty.
+      constraints:
+        - Skeptical of vague package inclusions.
+        - Wants evidence that a provider knows Paris well.
+      channels:
+        - Google Maps
+        - Google Search
+        - Long-form review sites
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 5
+      extraversion: 2
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Represents a
+      research-heavy traveler who still wants a decisive trusted recommendation.
+  - full_name: Nicole Alvarez
+    demographics:
+      age_range: 38-42
+      location: Miami, Florida
+      occupation: HR business partner
+      household: Married, one child
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: Family planner balancing aspiration with convenience
+      motivations:
+        - Wants the Paris trip to feel enriching and manageable.
+        - Looks for a provider that understands family travel realities.
+      behaviors:
+        - Searches for practical family itineraries and neighborhood guidance.
+        - Saves a shortlist of providers with clear support promises.
+      constraints:
+        - Needs clarity around transfers, walkability, and queue avoidance.
+        - Less interested in building the trip from scratch.
+      channels:
+        - Facebook groups
+        - Google Search
+        - Parenting travel blogs
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 5
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Adds a family-use
+      case with strong demand for practical support.
+  - full_name: Sophia Turner
+    demographics:
+      age_range: 26-30
+      location: Brooklyn, New York
+      occupation: Content strategist
+      household: Lives with partner
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: Style-conscious traveler planning a highly anticipated Paris getaway
+      motivations:
+        - Wants Paris to feel iconic and personally meaningful.
+        - Seeks guidance that still leaves room for discovery and aesthetic taste.
+      behaviors:
+        - Saves cafes, hotels, and neighborhoods from social media.
+        - Gets stuck converting inspiration into a realistic schedule.
+      constraints:
+        - Concerned about choosing touristy or low-quality experiences.
+        - Wants help without feeling overmanaged.
+      channels:
+        - Instagram
+        - Substack
+        - Boutique travel newsletters
+    personality_traits:
+      openness_to_experience: 5
+      conscientiousness: 3
+      extraversion: 4
+      agreeableness: 4
+      neuroticism: 4
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Shows the tension
+      between curated guidance and individual taste.
+  - full_name: David Foster
+    demographics:
+      age_range: 46-50
+      location: Nashville, Tennessee
+      occupation: Financial controller
+      household: Married, empty nester
+    attributes:
+      archetype: Supported First-Time Discoverers
+      life_stage: Midlife traveler finally taking a long-postponed Paris trip
+      motivations:
+        - Wants to feel prepared and confident in a destination he has idealized for years.
+        - Prefers a straightforward offer that simplifies decision-making.
+      behaviors:
+        - Reads destination guides and practical forums.
+        - Compares a few trusted providers rather than many options.
+      constraints:
+        - Not highly travel-confident outside North America.
+        - Needs clarity around transport, timing, and booking sequence.
+      channels:
+        - Google Search
+        - Trip forums
+        - Email
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 4
+      extraversion: 2
+      agreeableness: 4
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Supported First-Time Discoverers archetype. Represents an older
+      first-time traveler seeking certainty and simplicity.
+  - full_name: Claire Donovan
+    demographics:
+      age_range: 29-33
+      location: Boston, Massachusetts
+      occupation: Corporate attorney
+      household: Newly married
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: Newlywed planning a honeymoon-style Paris trip
+      motivations:
+        - Wants the trip to feel distinctly romantic and memorable.
+        - Looks for a provider that can elevate the experience beyond generic tourism.
+      behaviors:
+        - Starts with dream-trip inspiration and upgrades quickly if the value feels justified.
+        - Prefers curated recommendations over mass-market package options.
+      constraints:
+        - Limited time for detailed planning.
+        - High expectations create fear of a disappointing experience.
+      channels:
+        - Instagram
+        - Luxury travel blogs
+        - Referral from friends
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 4
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Anchored in honeymoon
+      expectations and emotional stakes.
+  - full_name: Brandon Scott
+    demographics:
+      age_range: 33-37
+      location: Charlotte, North Carolina
+      occupation: Regional operations manager
+      household: Married, no children
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: Anniversary traveler planning a meaningful couple trip
+      motivations:
+        - Wants the trip to mark a major relationship milestone.
+        - Values smooth coordination and memorable dining or experience moments.
+      behaviors:
+        - Researches signature experiences first, then builds the rest of the trip around them.
+        - Responds well to examples of how the trip will feel.
+      constraints:
+        - Does not want to waste time on trial-and-error planning.
+        - Needs to feel the premium spend is emotionally justified.
+      channels:
+        - Google Search
+        - YouTube
+        - Review platforms
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 4
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Shows a milestone buyer
+      focused on trip payoff rather than travel optimization alone.
+  - full_name: Maya Ellis
+    demographics:
+      age_range: 24-28
+      location: Los Angeles, California
+      occupation: Social media strategist
+      household: Lives with partner
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: Celebratory leisure traveler planning a birthday trip
+      motivations:
+        - Wants a visually memorable Paris trip that feels worthy of the occasion.
+        - Seeks recommendations that blend iconic and personal moments.
+      behaviors:
+        - Saves venue, hotel, and cafe inspiration obsessively.
+        - Prioritizes experiences with strong emotional and aesthetic appeal.
+      constraints:
+        - Budget is flexible only if the experience feels special.
+        - Easily turned off by generic package presentation.
+      channels:
+        - TikTok
+        - Instagram
+        - Creator newsletters
+    personality_traits:
+      openness_to_experience: 5
+      conscientiousness: 3
+      extraversion: 4
+      agreeableness: 4
+      neuroticism: 4
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Represents a younger
+      celebratory traveler with high emotional expectations.
+  - full_name: Andrew Patel
+    demographics:
+      age_range: 39-43
+      location: Dallas, Texas
+      occupation: Orthodontist
+      household: Married, two children staying home with grandparents
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: Parents taking a rare adults-only celebration trip
+      motivations:
+        - Wants a trip that feels rewarding enough to justify the effort and spend.
+        - Prioritizes ease, comfort, and distinctive moments.
+      behaviors:
+        - Delegates planning once trust is established.
+        - Pays attention to reviews mentioning service quality and special touches.
+      constraints:
+        - Limited travel windows.
+        - Intolerant of coordination mistakes because the trip is hard to repeat soon.
+      channels:
+        - Referral networks
+        - Premium card travel portals
+        - Google Search
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 4
+      extraversion: 2
+      agreeableness: 4
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Highlights a
+      high-opportunity buyer with low tolerance for service failure.
+  - full_name: Jenna Harper
+    demographics:
+      age_range: 31-35
+      location: Portland, Oregon
+      occupation: Nonprofit development director
+      household: Engaged
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: Engaged traveler planning a pre-wedding celebration trip
+      motivations:
+        - Wants Paris to feel intimate, meaningful, and worth remembering.
+        - Looks for curated experiences that balance romance and cultural depth.
+      behaviors:
+        - Reads sample itineraries and emotional storytelling content.
+        - Saves hotels and restaurants that feel special but not overly formal.
+      constraints:
+        - Mid-range budget with selective splurges.
+        - Wants to avoid looking like a generic tourist.
+      channels:
+        - Pinterest
+        - Travel blogs
+        - Instagram
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 5
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Captures selective premium
+      spend tied to emotional significance.
+  - full_name: Luis Ramirez
+    demographics:
+      age_range: 42-46
+      location: Phoenix, Arizona
+      occupation: Small business owner
+      household: Married, one teenager
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: Milestone birthday planner for a couple trip
+      motivations:
+        - Wants the trip to feel like a major life reward.
+        - Values smooth booking and a polished on-trip experience.
+      behaviors:
+        - Prefers a provider that can recommend standout experiences quickly.
+        - Focuses on how the trip will feel rather than on maximizing itinerary density.
+      constraints:
+        - Wants confidence before committing a larger discretionary spend.
+        - Does not enjoy piecing together multiple suppliers.
+      channels:
+        - Google Search
+        - YouTube
+        - Friend referrals
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 3
+      extraversion: 3
+      agreeableness: 4
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Represents a customer who
+      buys emotional payoff and convenience together.
+  - full_name: Priya Shah
+    demographics:
+      age_range: 27-31
+      location: Jersey City, New Jersey
+      occupation: Management consultant
+      household: Lives with partner
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: High-earning young professional planning a graduation celebration
+      motivations:
+        - Wants a meaningful reward trip with strong storytelling value.
+        - Prefers high-quality curation over generic bundled discounts.
+      behaviors:
+        - Researches intensively at first, then narrows to providers with clear point of view.
+        - Uses social proof to assess whether a trip feels special enough.
+      constraints:
+        - Very time-poor.
+        - Skeptical of broad package claims without concrete examples.
+      channels:
+        - Instagram
+        - Substack
+        - Referral networks
+    personality_traits:
+      openness_to_experience: 5
+      conscientiousness: 5
+      extraversion: 3
+      agreeableness: 3
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Blends high standards,
+      emotional stakes, and compressed planning time.
+  - full_name: Katie Morgan
+    demographics:
+      age_range: 34-38
+      location: Minneapolis, Minnesota
+      occupation: Pediatric nurse practitioner
+      household: Married, two children
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: Parents planning a Paris trip to celebrate ten years of marriage
+      motivations:
+        - Wants the trip to feel restorative, romantic, and easy.
+        - Seeks assurance that limited child-free time will be well used.
+      behaviors:
+        - Responds to suggested trip structures more than blank planning tools.
+        - Values inclusive planning and clear support touchpoints.
+      constraints:
+        - Tight scheduling window.
+        - Limited tolerance for avoidable friction or missed reservations.
+      channels:
+        - Facebook groups
+        - Google Search
+        - Travel newsletters
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 4
+      extraversion: 2
+      agreeableness: 5
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Shows how occasion-led
+      demand intersects with time scarcity and service expectations.
+  - full_name: Terrence Cole
+    demographics:
+      age_range: 45-49
+      location: Washington, DC
+      occupation: Policy advisor
+      household: Married, no children at home
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: Mature traveler planning a retirement-adjacent celebratory trip
+      motivations:
+        - Wants Paris to feel sophisticated and deeply memorable.
+        - Values confident service and recommendations matched to taste.
+      behaviors:
+        - Reads premium travel editorial content.
+        - Prefers booking with providers that seem thoughtful and well-informed.
+      constraints:
+        - Does not want to manage fragmented booking pieces.
+        - Requires confidence in service quality before purchase.
+      channels:
+        - Travel magazines
+        - Email newsletters
+        - Referrals
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 4
+      extraversion: 2
+      agreeableness: 4
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Reflects a more mature
+      occasion buyer looking for polish and confidence.
+  - full_name: Brooke Simmons
+    demographics:
+      age_range: 28-32
+      location: Tampa, Florida
+      occupation: Event planner
+      household: Lives with friends
+    attributes:
+      archetype: Occasion-Led Memory Makers
+      life_stage: Socially expressive traveler planning a milestone birthday trip
+      motivations:
+        - Wants the trip to feel celebratory, photogenic, and easy to enjoy.
+        - Looks for standout moments she can anchor the trip around.
+      behaviors:
+        - Saves many ideas quickly and then looks for help sequencing them.
+        - Is highly influenced by examples of memorable trip moments.
+      constraints:
+        - Moderate budget with a few intentional splurges.
+        - Easily disengages if offers feel too generic or mass-market.
+      channels:
+        - TikTok
+        - Instagram
+        - Creator travel content
+    personality_traits:
+      openness_to_experience: 5
+      conscientiousness: 3
+      extraversion: 5
+      agreeableness: 4
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Occasion-Led Memory Makers archetype. Adds a more socially
+      expressive celebratory use case.
+  - full_name: Ethan Walker
+    demographics:
+      age_range: 29-33
+      location: Salt Lake City, Utah
+      occupation: Mechanical engineer
+      household: Lives with spouse
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Independent planner optimizing a first Paris trip on a defined budget
+      motivations:
+        - Wants to stretch budget without sacrificing trip quality.
+        - Prefers tools and transparent options over hand-holding.
+      behaviors:
+        - Builds spreadsheets comparing airfare, neighborhoods, and hotel tradeoffs.
+        - Uses multiple browser tabs and maps before booking.
+      constraints:
+        - Sensitive to hidden fees and vague bundle pricing.
+        - Unwilling to pay for support that does not clearly save time or money.
+      channels:
+        - Google Flights
+        - Reddit
+        - Comparison sites
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 5
+      extraversion: 2
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Represents a
+      price-aware planner who values transparency and control.
+  - full_name: Lauren Price
+    demographics:
+      age_range: 26-30
+      location: Philadelphia, Pennsylvania
+      occupation: Public relations specialist
+      household: Lives with partner
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Early-career traveler planning an aspirational trip carefully
+      motivations:
+        - Wants Paris to feel premium within a realistic budget.
+        - Looks for expert shortcuts that do not remove choice.
+      behaviors:
+        - Mixes TikTok inspiration with price comparison and review reading.
+        - Books components separately unless a bundle proves clear value.
+      constraints:
+        - Sensitive to overall trip cost.
+        - Distrusts opaque upsells and unnecessary extras.
+      channels:
+        - TikTok
+        - Google Search
+        - Review sites
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 4
+      extraversion: 4
+      agreeableness: 3
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Illustrates a traveler
+      balancing aspiration with cost discipline.
+  - full_name: Kevin Ross
+    demographics:
+      age_range: 37-41
+      location: Raleigh, North Carolina
+      occupation: IT project manager
+      household: Married, one child
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Family budget manager planning an efficient Europe trip
+      motivations:
+        - Wants the trip to feel worth the spend without overpaying for convenience.
+        - Prefers configurable planning help rather than full-service packaging.
+      behaviors:
+        - Compares hotel location tradeoffs carefully.
+        - Uses forums and maps to validate advice before buying.
+      constraints:
+        - Family budget cap.
+        - High skepticism of emotional selling without practical detail.
+      channels:
+        - Reddit
+        - Google Maps
+        - Search
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 5
+      extraversion: 2
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Captures pragmatic
+      budget stewardship and a modular support preference.
+  - full_name: Alyssa Green
+    demographics:
+      age_range: 31-35
+      location: San Diego, California
+      occupation: Freelance photographer
+      household: Lives with partner
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Flexible independent traveler seeking aesthetic quality on a moderate budget
+      motivations:
+        - Wants Paris to feel rich in atmosphere without overspending.
+        - Prefers to choose standout experiences herself.
+      behaviors:
+        - Tracks hotel deals and flight timing closely.
+        - Uses local recommendation content more than packaged itineraries.
+      constraints:
+        - Income variability makes price timing important.
+        - Rejects rigid packages that reduce spontaneity.
+      channels:
+        - Instagram
+        - Google Flights
+        - Creator blogs
+    personality_traits:
+      openness_to_experience: 5
+      conscientiousness: 3
+      extraversion: 4
+      agreeableness: 3
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Adds a creativity-led
+      traveler who still optimizes spend carefully.
+  - full_name: Melissa Chen
+    demographics:
+      age_range: 34-38
+      location: Irvine, California
+      occupation: Finance manager
+      household: Married, no children
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Analytical couple planner comparing Paris against other Europe options
+      motivations:
+        - Wants objective confidence that Paris is the right trip choice.
+        - Seeks strong planning tools and transparent tradeoffs.
+      behaviors:
+        - Benchmarks Paris against London, Rome, and Barcelona.
+        - Evaluates offers based on total trip cost and included value.
+      constraints:
+        - Needs rational justification for premium moments.
+        - Dislikes vague value claims.
+      channels:
+        - Search
+        - Spreadsheet tools
+        - Review aggregators
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 5
+      extraversion: 2
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Represents a traveler
+      comparing Paris as one option in a broader Europe decision set.
+  - full_name: Derek Johnson
+    demographics:
+      age_range: 43-47
+      location: Kansas City, Missouri
+      occupation: Insurance broker
+      household: Married, two teenagers
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Cost-aware household planner balancing family priorities
+      motivations:
+        - Wants a high-quality trip with visible return on spend.
+        - Prefers to keep control over the booking path.
+      behaviors:
+        - Shops airfare aggressively.
+        - Responds to side-by-side pricing and inclusions tables.
+      constraints:
+        - Budget must compete with other family expenses.
+        - Dislikes service fees that do not obviously add value.
+      channels:
+        - Comparison engines
+        - Search
+        - Facebook groups
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Highlights a
+      mainstream family buyer who needs practical value proof.
+  - full_name: Natalie Cooper
+    demographics:
+      age_range: 28-32
+      location: New Orleans, Louisiana
+      occupation: Copywriter
+      household: Lives alone
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Solo traveler planning a self-directed Paris trip
+      motivations:
+        - Wants independence and cultural depth without paying for excess structure.
+        - Seeks a trusted source for a few key decisions, not end-to-end control.
+      behaviors:
+        - Reads neighborhood, cafe, and walkability content extensively.
+        - Books in stages as confidence grows.
+      constraints:
+        - Solo safety and neighborhood fit matter.
+        - Budget requires tradeoffs between lodging and experiences.
+      channels:
+        - Search
+        - Reddit
+        - Solo travel blogs
+    personality_traits:
+      openness_to_experience: 5
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 4
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Adds a solo-travel
+      scenario with strong desire for independence.
+  - full_name: Sean Murphy
+    demographics:
+      age_range: 39-43
+      location: Stamford, Connecticut
+      occupation: Procurement director
+      household: Married, no children
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Spreadsheet-driven planner optimizing total trip economics
+      motivations:
+        - Wants efficient decision-making and clear value.
+        - Responds to transparent recommendations grounded in practical logic.
+      behaviors:
+        - Uses spreadsheets for airfare, hotel, and experience comparisons.
+        - Favors self-service tools with expert overlays.
+      constraints:
+        - Rejects anything that feels salesy or emotionally vague.
+        - Needs hard proof that a package beats booking separately.
+      channels:
+        - Search
+        - Review sites
+        - Price alerts
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 5
+      extraversion: 2
+      agreeableness: 2
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Represents a highly
+      rational evaluator of travel offers.
+  - full_name: Isabel Torres
+    demographics:
+      age_range: 25-29
+      location: Houston, Texas
+      occupation: Architecture graduate student
+      household: Shares apartment with partner
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Passion-driven traveler curating a personally meaningful Paris trip
+      motivations:
+        - Wants access to Paris culture and design without overpaying.
+        - Prefers expert recommendations she can adapt herself.
+      behaviors:
+        - Builds custom maps and trip boards.
+        - Searches niche content on neighborhoods, museums, and cafe culture.
+      constraints:
+        - Savings-driven budget.
+        - Wants to protect spontaneity and creative freedom.
+      channels:
+        - Pinterest
+        - Search
+        - Niche blogs
+    personality_traits:
+      openness_to_experience: 5
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 4
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Reflects a
+      culturally-motivated traveler seeking control plus selective guidance.
+  - full_name: Monica Bell
+    demographics:
+      age_range: 36-40
+      location: Detroit, Michigan
+      occupation: Supply chain manager
+      household: Married, one child
+    attributes:
+      archetype: Self-Directed Value Maximizers
+      life_stage: Household decision-maker planning a long-anticipated Paris trip
+      motivations:
+        - Wants clarity, value, and a manageable booking process.
+        - Prefers to customize major trip components while using expert shortcuts.
+      behaviors:
+        - Researches extensively before spending.
+        - Evaluates offers based on transparency and control.
+      constraints:
+        - High sensitivity to hidden costs.
+        - Needs confidence that Paris is worth choosing now.
+      channels:
+        - Search
+        - Review platforms
+        - Travel forums
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 5
+      extraversion: 2
+      agreeableness: 4
+      neuroticism: 3
+    notes: >
+      Synthetic digividual for the Self-Directed Value Maximizers archetype. Adds a pragmatic
+      household planner with strong control needs.
+  - full_name: Victoria Hale
+    demographics:
+      age_range: 40-44
+      location: Greenwich, Connecticut
+      occupation: Private wealth advisor
+      household: Married, two children
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: Affluent family traveler outsourcing trip planning
+      motivations:
+        - Wants Paris to feel polished, elevated, and stress-free.
+        - Expects premium hotels, dining, and service recovery if anything goes wrong.
+      behaviors:
+        - Delegates planning to trusted experts.
+        - Uses brand reputation and service quality as core filters.
+      constraints:
+        - Minimal patience for friction.
+        - Wants assurance that recommendations are genuinely premium.
+      channels:
+        - Advisor referrals
+        - Premium card concierge
+        - Luxury travel media
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Represents a buyer who
+      purchases ease, confidence, and elevated taste.
+  - full_name: Cameron Lee
+    demographics:
+      age_range: 32-36
+      location: San Francisco, California
+      occupation: Startup founder
+      household: Lives with spouse
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: High-income time-poor traveler seeking curated efficiency
+      motivations:
+        - Wants a premium trip without spending personal time on planning.
+        - Prefers insider-quality recommendations and seamless execution.
+      behaviors:
+        - Pays for convenience readily once quality is clear.
+        - Values polished digital experience and high-touch service.
+      constraints:
+        - Extremely limited planning bandwidth.
+        - Intolerant of mediocrity or generic luxury packaging.
+      channels:
+        - Referral networks
+        - Premium newsletters
+        - Select travel advisors
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 3
+      extraversion: 3
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Reflects a convenience-led
+      premium buyer with high expectations.
+  - full_name: Elise Bennett
+    demographics:
+      age_range: 38-42
+      location: Newport Beach, California
+      occupation: Interior designer
+      household: Married, no children
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: Design-sensitive traveler seeking refined Paris curation
+      motivations:
+        - Wants the trip to feel stylish, intimate, and effortless.
+        - Values providers with taste and strong local point of view.
+      behaviors:
+        - Responds to beautifully curated recommendation sets.
+        - Wants fewer but better choices.
+      constraints:
+        - Avoids anything that feels mass-premium or over-scripted.
+        - Needs confidence in aesthetic and service standards.
+      channels:
+        - Luxury travel editorial
+        - Instagram
+        - Referral networks
+    personality_traits:
+      openness_to_experience: 5
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 4
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Emphasizes taste-based
+      premium positioning rather than status alone.
+  - full_name: Gregory Fields
+    demographics:
+      age_range: 50-54
+      location: Naples, Florida
+      occupation: Retired healthcare executive
+      household: Married, empty nester
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: Experienced traveler seeking comfort, service, and confidence
+      motivations:
+        - Wants a well-run Paris trip with minimal uncertainty.
+        - Prioritizes quality stays, transport ease, and trusted recommendations.
+      behaviors:
+        - Uses advisors and books earlier to secure preferred options.
+        - Pays for upgrades that reduce hassle.
+      constraints:
+        - Expects human support when plans change.
+        - Not interested in self-service assembly.
+      channels:
+        - Travel advisors
+        - Email
+        - Print and digital travel media
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 4
+      extraversion: 2
+      agreeableness: 4
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Represents a mature
+      high-value buyer prioritizing support quality.
+  - full_name: Sabrina Matthews
+    demographics:
+      age_range: 34-38
+      location: Washington, DC
+      occupation: Corporate communications VP
+      household: Married, one child
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: Busy executive planning a polished family or couple trip
+      motivations:
+        - Wants the trip to feel elevated and easy from booking through return.
+        - Seeks confidence that every detail has been thought through.
+      behaviors:
+        - Delegates itinerary assembly quickly once trust is established.
+        - Responds well to clear premium differentiation.
+      constraints:
+        - Very little planning time.
+        - No patience for inconsistent service.
+      channels:
+        - Referral networks
+        - Premium card services
+        - Email
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 5
+      extraversion: 3
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Illustrates the executive
+      buyer case for high-touch premium service.
+  - full_name: Julian Price
+    demographics:
+      age_range: 29-33
+      location: Manhattan, New York
+      occupation: Venture capital associate
+      household: Lives with partner
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: High-earning young traveler seeking elevated access
+      motivations:
+        - Wants Paris to feel efficient, premium, and culturally impressive.
+        - Values insider feel and minimal logistical drag.
+      behaviors:
+        - Uses premium brands as shortcuts to quality.
+        - Buys upgrades when they save time or add exclusivity.
+      constraints:
+        - Limited patience for generic recommendations.
+        - Wants premium convenience without losing social or cultural cachet.
+      channels:
+        - Premium newsletters
+        - Referral networks
+        - Luxury travel apps
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 3
+      extraversion: 4
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Highlights a younger
+      affluent traveler motivated by quality and efficient access.
+  - full_name: Caroline Hughes
+    demographics:
+      age_range: 44-48
+      location: Chicago, Illinois
+      occupation: Law firm partner
+      household: Married, two college-age children
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: High-spend traveler using vacations for restoration and quality time
+      motivations:
+        - Wants Paris to feel restorative, elegant, and free of avoidable stress.
+        - Expects strong service and well-matched recommendations.
+      behaviors:
+        - Books through trusted high-service providers.
+        - Values concierge support and responsive communication.
+      constraints:
+        - Time scarcity increases willingness to pay.
+        - Will abandon providers that create ambiguity.
+      channels:
+        - Advisor referrals
+        - Email
+        - Premium publications
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 5
+      extraversion: 2
+      agreeableness: 4
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Shows the importance of
+      confidence, communication, and quality matching.
+  - full_name: Damien Clarke
+    demographics:
+      age_range: 36-40
+      location: Bellevue, Washington
+      occupation: Cloud infrastructure director
+      household: Married, no children
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: Affluent couple traveler optimizing for ease and quality
+      motivations:
+        - Wants an elevated Paris trip with low cognitive load.
+        - Seeks assurance that someone else has solved the details well.
+      behaviors:
+        - Reads selectively and purchases quickly once trust is built.
+        - Values premium customer support and smooth on-trip coordination.
+      constraints:
+        - Little interest in DIY planning.
+        - Will pay more to avoid fragmented booking processes.
+      channels:
+        - Search
+        - Advisor referrals
+        - Premium email lists
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 4
+      extraversion: 2
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Represents a logic-led
+      premium buyer who still prioritizes low effort.
+  - full_name: Naomi Wright
+    demographics:
+      age_range: 47-51
+      location: Scottsdale, Arizona
+      occupation: Boutique hotel owner
+      household: Married, empty nester
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: Hospitality-savvy traveler with high standards for service details
+      motivations:
+        - Wants a Paris trip that feels distinctive, smooth, and expertly curated.
+        - Notices service quality details more than most travelers.
+      behaviors:
+        - Filters providers based on taste, responsiveness, and depth of local knowledge.
+        - Values bespoke-feeling recommendations over mass-market luxury.
+      constraints:
+        - High standards make generic premium offers ineffective.
+        - Expects quick, polished communication.
+      channels:
+        - Referral networks
+        - Luxury editorial
+        - Select travel specialists
+    personality_traits:
+      openness_to_experience: 4
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 3
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Useful for premium
+      positioning assumptions around taste and service excellence.
+  - full_name: Peter Lawson
+    demographics:
+      age_range: 52-56
+      location: Greenwich, Connecticut
+      occupation: Managing director in investment banking
+      household: Married, adult children
+    attributes:
+      archetype: Premium Seamless Indulgers
+      life_stage: Ultra-time-poor affluent traveler outsourcing nearly all planning
+      motivations:
+        - Wants a faultless Paris trip that feels worth scarce personal time.
+        - Values certainty, responsiveness, and premium access.
+      behaviors:
+        - Delegates quickly to a trusted service provider.
+        - Judges offers by credibility, service quality, and execution confidence.
+      constraints:
+        - Minimal tolerance for errors or slow response.
+        - No interest in assembling components personally.
+      channels:
+        - Referral networks
+        - Private banking and card networks
+        - Direct introductions
+    personality_traits:
+      openness_to_experience: 3
+      conscientiousness: 4
+      extraversion: 3
+      agreeableness: 2
+      neuroticism: 2
+    notes: >
+      Synthetic digividual for the Premium Seamless Indulgers archetype. Represents an extreme
+      premium convenience case that may shape high-touch service design.

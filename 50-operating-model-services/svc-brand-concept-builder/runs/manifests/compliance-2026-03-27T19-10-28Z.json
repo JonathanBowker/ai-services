@@ -1,0 +1,28 @@
+{
+  "repo": "svc-brand-concept-builder",
+  "checked_at": "2026-03-27T19:10:28Z",
+  "performed_by": "codex",
+  "scope": "repo_governance_scaffold",
+  "overall_status": "pass_with_known_gaps",
+  "checks": {
+    "markdown_front_matter": "pass",
+    "copyright_headers": "pass",
+    "governed_repo_structure": "pass",
+    "docs_folder_present": "pass",
+    "local_env_defaults_present": "pass",
+    "compliance_manifest_pattern": "pass",
+    "repo_contract_tests": "pass"
+  },
+  "exceptions": [
+    "No runnable service implementation exists yet, so verification currently covers repo governance and contract scaffolding rather than runtime behavior."
+  ],
+  "evidence": {
+    "test_command": "python3 -m unittest discover -s tests -v",
+    "governed_paths": [
+      "docs/README.md",
+      "runs/manifests/compliance.latest.json",
+      "runs/manifests/compliance-2026-03-27T19-10-28Z.json",
+      "tests/test_repo_contracts.py"
+    ]
+  }
+}

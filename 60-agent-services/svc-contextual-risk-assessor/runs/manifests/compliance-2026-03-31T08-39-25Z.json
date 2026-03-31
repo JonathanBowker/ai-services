@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-03-31T08:39:25Z",
+  "checks_performed": [
+    {
+      "evidence": [
+        "AGENTS.md",
+        "README.md",
+        "docs/index.md",
+        "service/AGENTS.md"
+      ],
+      "name": "documentation_and_governance_contract",
+      "status": "passed"
+    },
+    {
+      "evidence": [
+        "scripts/run_assessment.py",
+        "service/models/runtime.py",
+        "service/state/filesystem.py",
+        "service/workflows/bootstrap.py",
+        "service/workflows/intake.py"
+      ],
+      "name": "repo_structure_and_runtime_layout",
+      "status": "passed"
+    },
+    {
+      "evidence": [
+        "python3 -m py_compile 60-agent-services/svc-contextual-risk-assessor/scripts/run_assessment.py 60-agent-services/svc-contextual-risk-assessor/service/models/runtime.py 60-agent-services/svc-contextual-risk-assessor/service/state/filesystem.py 60-agent-services/svc-contextual-risk-assessor/service/workflows/bootstrap.py 60-agent-services/svc-contextual-risk-assessor/service/workflows/intake.py 60-agent-services/svc-contextual-risk-assessor/tests/test_assessment_scaffold.py"
+      ],
+      "name": "python_compile_check",
+      "status": "passed"
+    },
+    {
+      "evidence": [
+        "python3 -m unittest discover -s 60-agent-services/svc-contextual-risk-assessor/tests -v",
+        "tests/test_assessment_scaffold.py"
+      ],
+      "name": "smoke_and_contract_tests",
+      "status": "passed"
+    },
+    {
+      "evidence": [
+        "python3 60-agent-services/svc-contextual-risk-assessor/scripts/run_assessment.py --assessment-id compliance-smoke --company-name \"Compliance Smoke\" --input-dir <tempdir> --verbose",
+        "runs/manifests/compliance-smoke.json",
+        "runs/checkpoints/compliance-smoke/intake/manifest.json"
+      ],
+      "name": "stage_0a_cli_smoke_run",
+      "status": "passed"
+    }
+  ],
+  "evidence_paths": [
+    "compliance.latest.json",
+    "runs/manifests/compliance.latest.json",
+    "runs/manifests/compliance-2026-03-31T08-39-25Z.json",
+    "tests/test_assessment_scaffold.py",
+    "runs/manifests/compliance-smoke.json",
+    "runs/checkpoints/compliance-smoke/intake/manifest.json"
+  ],
+  "exceptions_or_known_gaps": [],
+  "notes": [
+    "Compliance was assessed against the current checked-in scaffold scope.",
+    "The repo is scaffold-first by design, and the documented future stages remain planned scope rather than undocumented drift."
+  ],
+  "overall_status": "compliant_for_current_scaffold_scope",
+  "performer": "Codex (GPT-5)",
+  "repo_name": "svc-contextual-risk-assessor",
+  "scope_status": "scaffold-first"
+}

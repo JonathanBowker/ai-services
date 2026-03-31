@@ -1,0 +1,36 @@
+{
+  "repo": "wf-digividuals-research",
+  "checked_at": "2026-03-27T20:23:07Z",
+  "performed_by": "codex",
+  "scope": "stricter_root_alignment",
+  "overall_status": "pass",
+  "checks": {
+    "readme_and_agents_updated": "pass",
+    "durable_markdown_front_matter": "pass",
+    "script_docstrings": "pass",
+    "requirements_manifest_present": "pass",
+    "compliance_manifest_pattern": "pass",
+    "repo_tests": "pass",
+    "root_skeleton_alignment": "pass"
+  },
+  "exceptions": [
+    "Study-specific working markdown under studies/* and copy-oriented markdown templates under templates/study/*.md are governed by the local AGENTS.md exemptions rather than universal front matter.",
+    "The repo intentionally keeps workflow-native top-level directories such as templates/, libraries/, and studies/ alongside the stricter root skeleton."
+  ],
+  "evidence": {
+    "test_command": "python3 -m unittest discover -s 20-research-services/wf-digividuals-research/tests -v",
+    "governed_paths": [
+      "README.md",
+      "AGENTS.md",
+      "docs/README.md",
+      "examples/README.md",
+      "requirements.txt",
+      ".agents/skills/",
+      "runs/checkpoints/",
+      "runs/logs/",
+      "runs/manifests/compliance.latest.json",
+      "runs/outputs/",
+      "runs/manifests/compliance-2026-03-27T20-23-07Z.json"
+    ]
+  }
+}

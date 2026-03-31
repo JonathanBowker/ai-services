@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-03-31T09:00:37Z",
+  "checks_performed": [
+    {
+      "details": {
+        "missing_paths": []
+      },
+      "evidence": [
+        "/Users/jbb/AI-Services/40-computer-vision-services/svc-image-metadata-builder"
+      ],
+      "name": "repo_structure_and_required_paths",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "invalid_markdown_files": []
+      },
+      "evidence": [
+        "README.md",
+        "AGENTS.md",
+        "docs/index.md"
+      ],
+      "name": "documentation_front_matter",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 0,
+        "output_preview": "\u2705 Exported 1 records to /var/folders/t_/3l5bdphd5b9cgcfpjphr7gnh0000gn/T/tmpv0yps935/datasets/datasets_knowledge_base.json (csv: /var/folders/t_/3l5bdphd5b9cgcfpjphr7gnh0000gn/T/tmpv0yps935/datasets/datasets_knowledge_base.csv) skipped_no_gpt=0 skipped_too_few_keywords=0\nWritten 2 entries to /var/folders/t_/3l5bdphd5b9cgcfpjphr7gnh0000gn/T/tmpwuxmm1fq/shoot_jsons/shoot_0001.json\nWritten 1 entries to /var/folders/t_/3l5bdphd5b9cgcfpjphr7gnh0000gn/T/tmpdybzwvzt/shoot_jsons/shoot_0001.json\n\ntest_analysis_model_defaults_to_repo_env_var (test_service_contracts.ServiceContractTests) ... ok\ntest_batch_export_writes_datasets_outputs (test_service_contracts.ServiceContractTests) ... 2026-03-31 10:00:37,476 INFO svc_image_metadata_builder.07_export_batch_to_knowledge_base Exported 1 records to /var/folders/t_/3l5bdphd5b9cgcfpjphr7gnh0000gn/T/tmpv0yps935/datasets/datasets_knowledge_base.json and /var/folders/t_/3l5bdphd5b9cgcfpjphr7gnh0000gn/T/tmpv0yps935/datasets/datasets_knowledge_base.csv (skipped_no_gpt=0 skipped_too_few_keywords=0)\nok\ntest_csv_to_json_by_shoot_cli (test_service_contracts.ServiceContractTests) ... 2026-03-31 10:00:37,512 INFO svc_image_metadata_builder.03_batch_transform_csv_to_json Wrote 1 per-shoot JSON files into /var/folders/t_/3l5bdphd5b9cgcfpjphr7gnh0000gn/T/tmpwuxmm1fq/shoot_jsons\nok\ntest_csv_to_json_can_write_debug_log_file (test_service_contracts.ServiceContractTests) ... 2026-03-31 10:00:37,553 INFO svc_image_metadata_builder.03_batch_transform_csv_to_json Wrote 1 per-shoot JSON files into /var/folders/t_/3l5bdphd5b9cgcfpjphr7gnh0000gn/T/tmpdybzwvzt/shoot_jsons\nok\ntest_governed_runtime_dirs_exist (test_service_contracts.ServiceContractTests) ... ok\ntest_tag_model_defaults_to_repo_env_var (test_service_contracts.ServiceContractTests) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.119s\n\nOK\n"
+      },
+      "evidence": [
+        "python3 -m unittest discover -s 40-computer-vision-services/svc-image-metadata-builder/tests -v"
+      ],
+      "name": "automated_verification_suite",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 0,
+        "output_preview": "\u2705 Metadata saved to: runs/outputs/image_json/MON0001001_metadata.json\n\u2705 Metadata saved to: runs/outputs/image_json/MON0001002_metadata.json\n\u2705 Metadata saved to: runs/outputs/image_json/MON0001003_metadata.json\n"
+      },
+      "evidence": [
+        "cd 40-computer-vision-services/svc-image-metadata-builder && python3 scripts/01.batch_extract_full_metadata.py --batch 001"
+      ],
+      "name": "operator_smoke_run_1",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 0,
+        "output_preview": "\u2705 Processed 3 JSON files successfully.\n\u2705 Generated 1 batch-wise JSON & CSV files.\n"
+      },
+      "evidence": [
+        "cd 40-computer-vision-services/svc-image-metadata-builder && python3 scripts/02.batch_transform_metadata.py --batch 001 --no-combined"
+      ],
+      "name": "operator_smoke_run_2",
+      "status": "passed"
+    }
+  ],
+  "evidence_paths": [
+    "compliance.latest.json",
+    "runs/manifests/compliance.latest.json",
+    "runs/manifests/compliance-2026-03-31T09-00-37Z.json"
+  ],
+  "exceptions_or_known_gaps": [],
+  "notes": [],
+  "overall_status": "compliant",
+  "performer": "codex-local",
+  "repo_name": "svc-image-metadata-builder",
+  "scope_status": "local-cron-smoke"
+}

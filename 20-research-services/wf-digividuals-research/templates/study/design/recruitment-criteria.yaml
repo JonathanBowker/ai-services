@@ -1,0 +1,11 @@
+recruitment_criteria:
+  inclusion_criteria:
+    - Add the minimum criteria a participant must meet.
+  exclusion_criteria:
+    - Add disqualifying conditions here.
+  quotas:
+    - segment: null
+      target_count: null
+      notes: null
+  notes: >
+    Document how criteria should be interpreted and where recruiter discretion is acceptable.

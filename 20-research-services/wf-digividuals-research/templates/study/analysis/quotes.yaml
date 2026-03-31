@@ -1,0 +1,9 @@
+quotes:
+  - quote_id: null
+    participant_id: null
+    source_transcript: null
+    excerpt: >
+      Add a verbatim quote from fieldwork evidence here.
+    topic: null
+    notes: >
+      Leave empty until evidence exists. Never fabricate quotes.

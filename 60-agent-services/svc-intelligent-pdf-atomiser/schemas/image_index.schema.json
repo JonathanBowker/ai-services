@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "required": ["document_id", "image_count", "images"],
+  "properties": {
+    "document_id": { "type": "string" },
+    "image_count": { "type": "integer" },
+    "images": { "type": "array" }
+  }
+}

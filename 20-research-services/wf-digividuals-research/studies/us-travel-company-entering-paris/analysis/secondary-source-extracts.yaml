@@ -1,0 +1,22 @@
+secondary_source_extracts:
+  - extract_id: paris-study-example-nonapplicable-acfe
+    source_id: acfe-2024-report-to-the-nations
+    claim_type: applicability-boundary
+    topic: topic-fit
+    claim_summary: >
+      The ACFE report is a credible benchmark for occupational fraud patterns but does not directly
+      address leisure travel demand, Paris trip planning, or destination purchase behavior.
+    source_excerpt: >
+      Registered as a domain report example rather than a travel-demand evidence source.
+    evidence_strength: high
+    applicability: >
+      Useful as a methodological example of source grounding and as a reminder to match source topic
+      to study topic before using secondary research to shape outputs.
+    limitations: >
+      Should not be used to support traveler archetypes, digividuals, pricing, or conversion claims
+      in this study.
+    linked_artifacts:
+      - design/archetypes.yaml
+      - design/digividual-profiles.yaml
+    notes: >
+      This extract is intentionally about scope control rather than substantive Paris travel insight.

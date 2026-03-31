@@ -1,0 +1,8 @@
+{
+  "route_count": 3,
+  "default_run_prefix": "brand-concept",
+  "output_filenames": {
+    "package_json": "concept_package.json",
+    "package_markdown": "concept_package.md"
+  }
+}

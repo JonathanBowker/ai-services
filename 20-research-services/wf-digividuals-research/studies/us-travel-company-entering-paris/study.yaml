@@ -1,0 +1,18 @@
+study:
+  slug: "us-travel-company-entering-paris"
+  title: "US Travel Company Entering Paris"
+  status: draft
+  created_on: "2026-03-25"
+  market: us
+  locale: en-US
+  tags:
+    - travel
+    - destination-demand
+    - paris
+    - france
+    - us-travelers
+  notes: >
+    This study is intended to support a travel company offering Paris trips to US travelers.
+    The core market question is how to position, package, and sell Paris travel to US-based
+    customers rather than how to acquire local Paris residents as customers. The exact business
+    model and offer scope still need to be clarified in the design artefacts before fieldwork begins.

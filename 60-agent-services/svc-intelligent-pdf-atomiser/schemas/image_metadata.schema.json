@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "image_id",
+    "document_id",
+    "title",
+    "description",
+    "keywords",
+    "image_type",
+    "page_number",
+    "section_slug",
+    "descriptor_slug",
+    "source_filename"
+  ],
+  "properties": {
+    "image_id": { "type": "string" },
+    "document_id": { "type": "string" },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "keywords": { "type": "array" },
+    "image_type": { "type": "string" },
+    "page_number": { "type": "integer" },
+    "section_slug": { "type": "string" },
+    "descriptor_slug": { "type": "string" },
+    "source_filename": { "type": "string" }
+  }
+}

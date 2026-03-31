@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-03-31T08:53:54Z",
+  "checks_performed": [
+    {
+      "details": {
+        "missing_paths": []
+      },
+      "evidence": [
+        "/Users/jbb/AI-Services/60-agent-services/svc-intelligent-pdf-atomiser"
+      ],
+      "name": "repo_structure_and_required_paths",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "invalid_markdown_files": []
+      },
+      "evidence": [
+        "README.md",
+        "AGENTS.md",
+        "docs/index.md"
+      ],
+      "name": "documentation_front_matter",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 0,
+        "output_preview": "_common.CommonWorkflowTests) ... ok\ntest_slugify_normalizes_values (test_common.CommonWorkflowTests) ... ok\ntest_validate_simple_schema_rejects_missing_required_field (test_common.CommonWorkflowTests) ... ok\ntest_write_stage_manifest_persists_schema_valid_payload (test_common.CommonWorkflowTests) ... ok\ntest_stage_10_package_copies_expected_artifacts (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_11_see_backfills_confidence_band_before_writing_entities (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_11_see_preserves_successful_openai_chunks_when_later_chunk_fails (test_late_stages.LateStageArtifactTests) ... 2026-03-31 09:53:54,266 WARNING OpenAI stage-11 entity extraction failed for chunk 2 (design-elements-pages-08-13): boom\n2026-03-31 09:53:54,266 WARNING OpenAI stage-11 entity extraction failed for chunk 3 (design-elements-pages-14-14): boom\nok\ntest_stage_11_see_splits_large_brand_book_by_contents_sections (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_11_see_splits_verbal_identity_into_statement_nodes (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_11_see_subdivides_oversized_section_into_page_windows (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_11_see_uses_full_entity_slug_for_policy_ids (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_11_see_uses_openai_entities_when_available (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_11_see_writes_entities_artifact (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_6_naming_writes_registry_and_named_image (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_7_markdown_writes_image_and_text_to_output (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_8_verify_flags_missing_image_reference (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_8_verify_includes_graph_validation_when_brand_graph_exists (test_late_stages.LateStageArtifactTests) ... ok\ntest_stage_9_cdn_rewrites_local_image_paths_when_enabled (test_late_stages.LateStageArtifactTests) ... ok\ntest_create_placeholder_png_writes_png_signature (test_pdf_tools.PdfToolsTests) ... ok\ntest_extract_images_returns_empty_index_for_text_only_pdf (test_pdf_tools.PdfToolsTests) ... ok\ntest_extract_text_fragments_reads_literal_strings (test_pdf_tools.PdfToolsTests) ... ok\ntest_has_embedded_images_false_for_minimal_fixture (test_pdf_tools.PdfToolsTests) ... ok\ntest_parse_pdf_version_and_page_count (test_pdf_tools.PdfToolsTests) ... ok\ntest_split_text_by_page_creates_page_records (test_pdf_tools.PdfToolsTests) ... ok\ntest_stage_0_normalise_writes_canonical_pdf_and_manifest (test_stages.StageContractTests) ... ok\ntest_stage_1_ingest_writes_expected_profile_and_manifest (test_stages.StageContractTests) ... ok\ntest_stage_4_categorise_detects_brand_book_category (test_stages.StageContractTests) ... ok\ntest_stage_4_categorise_detects_clearance_in_principle_category (test_stages.StageContractTests) ... ok\ntest_stage_4_categorise_prefers_questionnaire_over_statement_signals (test_stages.StageContractTests) ... ok\ntest_stage_4_categorise_uses_llm_refinement_for_broad_report_category (test_stages.StageContractTests) ... ok\ntest_stage_4_categorise_writes_expected_categorisation (test_stages.StageContractTests) ... ok\ntest_cannot_start_from_stage_one_without_stage_zero (test_workflow_smoke.WorkflowSmokeTests) ... 2026-03-31 09:53:54,331 ERROR Stage 1 blocked because stage 0 is not successful\nok\ntest_cannot_start_from_stage_two_without_stage_one (test_workflow_smoke.WorkflowSmokeTests) ... 2026-03-31 09:53:54,333 ERROR Stage 2 blocked because stage 1 is not successful\nok\ntest_invalid_stage_range_raises_pipeline_error (test_workflow_smoke.WorkflowSmokeTests) ... ok\ntest_resume_skips_completed_stages (test_workflow_smoke.WorkflowSmokeTests) ... ok\ntest_run_pipeline_creates_expected_outputs (test_workflow_smoke.WorkflowSmokeTests) ... ok\n\n----------------------------------------------------------------------\nRan 37 tests in 0.141s\n\nOK\n"
+      },
+      "evidence": [
+        "python3 -m unittest discover -s 60-agent-services/svc-intelligent-pdf-atomiser/tests -v"
+      ],
+      "name": "automated_verification_suite",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 0,
+        "output_preview": "workflow completed for job compliance-cron\nworkspace: /Users/jbb/AI-Services/60-agent-services/svc-intelligent-pdf-atomiser/runs/checkpoints/compliance-cron\noutputs: /Users/jbb/AI-Services/60-agent-services/svc-intelligent-pdf-atomiser/runs/outputs/compliance-cron\n\n2026-03-31 09:53:54,441 INFO Log file: /Users/jbb/AI-Services/60-agent-services/svc-intelligent-pdf-atomiser/runs/logs/compliance-cron/pipeline.log\n2026-03-31 09:53:54,441 INFO CLI invocation started input=60-agent-services/svc-intelligent-pdf-atomiser/examples/2024-Report-to-the-Nations.pdf\n2026-03-31 09:53:54,447 INFO Starting pipeline job_id=compliance-cron document_id=2024-report-to-the-nations-fb6b2335a2 start_stage=0 end_stage=1 resume=False\n2026-03-31 09:53:54,447 INFO Running stage 0 (input_normalisation)\n2026-03-31 09:53:54,459 INFO Completed stage 0 (input_normalisation)\n2026-03-31 09:53:54,459 INFO Running stage 1 (pdf_ingestion_and_structure_analysis)\n2026-03-31 09:54:41,015 INFO Completed stage 1 (pdf_ingestion_and_structure_analysis)\n2026-03-31 09:54:41,020 INFO Pipeline completed job_id=compliance-cron document_id=2024-report-to-the-nations-fb6b2335a2\n"
+      },
+      "evidence": [
+        "python3 60-agent-services/svc-intelligent-pdf-atomiser/scripts/run_pdf_workflow.py --input 60-agent-services/svc-intelligent-pdf-atomiser/examples/2024-Report-to-the-Nations.pdf --job-id compliance-cron --end-stage 1 --verbose"
+      ],
+      "name": "operator_smoke_run_1",
+      "status": "passed"
+    }
+  ],
+  "evidence_paths": [
+    "compliance.latest.json",
+    "runs/manifests/compliance.latest.json",
+    "runs/manifests/compliance-2026-03-31T08-53-54Z.json"
+  ],
+  "exceptions_or_known_gaps": [],
+  "notes": [],
+  "overall_status": "compliant",
+  "performer": "codex-local",
+  "repo_name": "svc-intelligent-pdf-atomiser",
+  "scope_status": "local-cron-smoke"
+}

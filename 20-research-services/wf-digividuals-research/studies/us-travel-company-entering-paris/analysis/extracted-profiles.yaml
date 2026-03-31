@@ -1,0 +1,13 @@
+extracted_profiles:
+  - participant_id: null
+    source_transcript: null
+    demographics: {}
+    attributes: {}
+    personality_traits:
+      openness_to_experience: null
+      conscientiousness: null
+      extraversion: null
+      agreeableness: null
+      neuroticism: null
+    notes: >
+      Only extract from actual fieldwork artefacts. Do not infer beyond the evidence without noting it.

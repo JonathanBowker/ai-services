@@ -1,0 +1,31 @@
+{
+  "repo": "svc-virtual-photographer",
+  "checked_at": "2026-03-27T20:36:18Z",
+  "performed_by": "codex",
+  "scope": "first_working_implementation",
+  "overall_status": "pass",
+  "checks": {
+    "governed_repo_structure": "pass",
+    "readme_and_agents_present": "pass",
+    "brief_schema_present": "pass",
+    "prompt_contracts_present": "pass",
+    "repo_tests": "pass",
+    "dry_run_workflow_execution": "pass",
+    "pixlex_like_batch_export": "pass"
+  },
+  "exceptions": [
+    "OpenAI image generation is optional and was not exercised in this compliance pass to avoid paid API usage."
+  ],
+  "evidence": {
+    "test_command": "python3 -m unittest discover -s 40-computer-vision-services/svc-virtual-photographer/tests -v",
+    "sample_run_command": "python3 scripts/run_virtual_photographer.py --brief examples/briefs/sample_editorial_shoot.yaml --run-id sample-virtual-shoot",
+    "governed_paths": [
+      "README.md",
+      "AGENTS.md",
+      "schemas/shoot-brief.schema.json",
+      "service/workflows/orchestrator.py",
+      "runs/manifests/run-sample-virtual-shoot.json",
+      "runs/outputs/sample-virtual-shoot/batch_exports/batch_001_metadata.json"
+    ]
+  }
+}

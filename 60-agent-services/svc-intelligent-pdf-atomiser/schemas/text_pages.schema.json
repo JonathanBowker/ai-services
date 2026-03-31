@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "required": ["document_id", "page_count", "pages"],
+  "properties": {
+    "document_id": { "type": "string" },
+    "page_count": { "type": "integer" },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["page_number", "text", "char_count", "extraction_confidence"],
+        "properties": {
+          "page_number": { "type": "integer" },
+          "text": { "type": "string" },
+          "char_count": { "type": "integer" },
+          "extraction_confidence": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+project_name: John Deere Harvest Campaign
+client_name: John Deere
+shoot_name: Combine Harvester Field Shoot
+creative_goal: >-
+  Create a premium agricultural image suite showing a John Deere combine
+  harvester actively working in a broad field under a sky with visible clouds.
+  The set should balance machine detail, scale, atmosphere, and operational
+  credibility.
+brand_context: >-
+  John Deere is a globally recognized agricultural machinery brand associated
+  with capability, reliability, and hard-working field performance.
+audience:
+  - Farmers and agricultural operators evaluating modern harvest equipment.
+  - Dealers, marketers, and editorial teams needing premium harvest imagery.
+hero_subject: John Deere combine harvester working through a ripe grain field.
+deliverables:
+  - Hero field image
+  - Header close-up detail
+  - Wheel and grain texture close-up
+  - Mid distant harvest pass
+  - Wide environmental field view
+  - Aerial field pattern shot
+  - Aerial machine in landscape
+  - Dust trail action image
+  - Side profile working shot
+  - Front three-quarter approach view
+  - Operator cab detail
+  - End-of-row wide landscape
+visual_style:
+  - Premium agricultural photography
+  - Documentary realism
+  - Atmospheric late-day light
+  - Crisp machinery detail
+location_style: Broad wheat field with cut rows, stubble, rolling horizon, and some clouds in the sky.
+lighting_style: Bright natural daylight with defined cloud detail and light dust haze.
+props:
+  - Dust plume
+  - Cut grain rows
+  - Uncut wheat heads
+  - Header blades
+  - Cab glass reflections
+wardrobe:
+  - Practical farm workwear
+  - Neutral operator clothing
+constraints:
+  - Keep the John Deere machine visually accurate and recognizable.
+  - Preserve realistic field scale, crop texture, and harvest conditions.
+  - Include a mix of close-up, aerial, mid-distance, and wide environmental images.
+  - Keep some visible clouds in the sky rather than a flat empty background.
+aspect_ratio: "3:2"
+orientation: Landscape
+shot_count: 12
+notes: >-
+  Prioritize credible agricultural storytelling, strong machine presence, and
+  a mix of commercial clarity and documentary realism.

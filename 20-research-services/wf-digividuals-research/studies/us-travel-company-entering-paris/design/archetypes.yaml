@@ -1,0 +1,106 @@
+archetypes:
+  - name: Supported First-Time Discoverers
+    priority: high
+    audience_type: primary
+    reason: >
+      This archetype represents first-time Paris travelers from the US who want reassurance,
+      itinerary support, and practical clarity. They are often high-opportunity customers because
+      they feel meaningful planning friction and may pay for trusted guidance.
+    criteria:
+      - First trip to Paris or first independent trip to Paris.
+      - Needs help with planning, neighborhoods, timing, and must-do choices.
+      - High concern about getting the trip wrong or missing essentials.
+      - Responds to trust signals, bundled convenience, and destination expertise.
+    goals:
+      - Feel confident that the trip covers Paris highlights without avoidable mistakes.
+      - Reduce planning stress before booking.
+      - Access a practical, understandable itinerary framework.
+    data_points:
+      - Paris familiarity and number of prior visits.
+      - Desired level of itinerary support.
+      - Trust signals required before booking.
+      - Planning timeline and decision anxiety.
+      - Interest in bundled products or guided add-ons.
+    number_of_interviews: 8
+    notes: >
+      This archetype may overlap with occasion-led travelers when the Paris trip is a honeymoon or
+      anniversary. The key distinction is high dependence on guidance rather than premium service
+      expectations alone.
+  - name: Occasion-Led Memory Makers
+    priority: high
+    audience_type: primary
+    reason: >
+      This archetype captures travelers booking Paris around a milestone such as a honeymoon,
+      anniversary, graduation trip, or major birthday. They tend to optimize for emotional payoff,
+      confidence, and memorable experiences rather than pure efficiency.
+    criteria:
+      - Trip is tied to a milestone, celebration, or emotionally important life event.
+      - Willing to pay more for smoother coordination and memorable moments.
+      - Seeks reassurance that the experience will feel special, not generic.
+      - Often needs help balancing iconic Paris moments with personal relevance.
+    goals:
+      - Create a trip that feels memorable and worth the spend.
+      - Avoid disappointing logistics or tourist traps.
+      - Combine classic Paris highlights with meaningful signature moments.
+    data_points:
+      - Occasion type and emotional importance of the trip.
+      - Spend flexibility for upgrades or premium inclusions.
+      - Appetite for customization and concierge-like planning.
+      - Preference for romantic, family, or celebratory experiences.
+      - Booking triggers tied to confidence and perceived uniqueness.
+    number_of_interviews: 6
+    notes: >
+      Occasion-led travelers can appear in several income bands. The unifying factor is the
+      importance of the trip outcome, not simply budget level.
+  - name: Self-Directed Value Maximizers
+    priority: high
+    audience_type: primary
+    reason: >
+      This archetype includes independent travelers who enjoy research and want strong value
+      without feeling low-end. They may resist opaque packages but still respond to tools,
+      transparent pricing, and modular trip-building support.
+    criteria:
+      - Actively compares prices, neighborhoods, itineraries, and alternatives.
+      - Prefers flexibility and control over a tightly guided package.
+      - Wants Paris to feel high-value, not necessarily low-cost.
+      - Comfortable assembling parts of the trip if the offer remains transparent.
+    goals:
+      - Maximize trip quality for the budget.
+      - Keep control over choices while reducing wasted research time.
+      - Access transparent recommendations and practical planning tools.
+    data_points:
+      - Budget sensitivity and total trip spend target.
+      - DIY planning confidence and channel usage.
+      - Receptiveness to modular bundles or add-on upsells.
+      - Price comparison behavior and booking trigger points.
+      - Tradeoffs between flexibility and convenience.
+    number_of_interviews: 6
+    notes: >
+      These travelers may look similar to self-directed repeat visitors, but the defining trait is
+      value optimization and control rather than destination familiarity alone.
+  - name: Premium Seamless Indulgers
+    priority: medium
+    audience_type: secondary
+    reason: >
+      This archetype represents affluent or high-spend travelers who want Paris to feel effortless,
+      curated, and high-touch. They matter because they may deliver high revenue per booking and
+      illuminate premium product and partnership opportunities.
+    criteria:
+      - High willingness to pay for convenience, exclusivity, and strong service.
+      - Expects frictionless planning and polished execution.
+      - Values premium stays, elevated dining, access, and concierge support.
+      - Uses trust, reputation, and service quality as primary decision factors.
+    goals:
+      - Experience Paris in a way that feels seamless and elevated.
+      - Avoid time loss, uncertainty, and mediocre service.
+      - Access premium recommendations and curated local experiences.
+    data_points:
+      - Total spend range and upgrade behavior.
+      - Preference for full-service planning versus delegated coordination.
+      - Desired level of exclusivity and local access.
+      - Sensitivity to trust, service recovery, and brand prestige.
+      - Use of advisors, premium cards, or concierge channels.
+    number_of_interviews: 4
+    notes: >
+      This archetype is marked secondary because it may not define the initial go-to-market motion,
+      but it is strategically important for margin, partnerships, and premium positioning.

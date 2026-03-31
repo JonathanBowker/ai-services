@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Statistical Summary",
+  "type": "object",
+  "required": ["statistical_summary"],
+  "properties": {
+    "statistical_summary": {
+      "type": "object",
+      "required": ["sample", "metrics"],
+      "properties": {
+        "sample": {
+          "type": "object",
+          "required": ["total_respondents", "qualified_respondents", "weighting_applied", "notes"],
+          "properties": {
+            "total_respondents": {
+              "anyOf": [
+                { "type": "integer" },
+                { "type": "null" }
+              ]
+            },
+            "qualified_respondents": {
+              "anyOf": [
+                { "type": "integer" },
+                { "type": "null" }
+              ]
+            },
+            "weighting_applied": {
+              "anyOf": [
+                { "type": "boolean" },
+                { "type": "null" }
+              ]
+            },
+            "notes": { "type": "string" }
+          },
+          "additionalProperties": true
+        },
+        "metrics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["metric_id", "label", "population", "statistic", "value", "unit", "notes"],
+            "properties": {
+              "metric_id": {
+                "anyOf": [
+                  { "type": "string" },
+                  { "type": "null" }
+                ]
+              },
+              "label": {
+                "anyOf": [
+                  { "type": "string" },
+                  { "type": "null" }
+                ]
+              },
+              "population": {
+                "anyOf": [
+                  { "type": "string" },
+                  { "type": "null" }
+                ]
+              },
+              "statistic": {
+                "anyOf": [
+                  { "type": "string" },
+                  { "type": "null" }
+                ]
+              },
+              "value": {
+                "anyOf": [
+                  { "type": "number" },
+                  { "type": "string" },
+                  { "type": "null" }
+                ]
+              },
+              "unit": {
+                "anyOf": [
+                  { "type": "string" },
+                  { "type": "null" }
+                ]
+              },
+              "notes": { "type": "string" }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

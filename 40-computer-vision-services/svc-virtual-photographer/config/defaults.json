@@ -1,0 +1,8 @@
+{
+  "default_shot_count": 4,
+  "default_batch_number": "001",
+  "default_shoot_number": "0001",
+  "default_output_size": "auto_per_shot",
+  "default_output_quality": "high",
+  "default_prompt_version": "virtual_photographer_v1"
+}

@@ -1,0 +1,34 @@
+{
+  "repo": "svc-brand-concept-builder",
+  "checked_at": "2026-03-27T19:26:20Z",
+  "performed_by": "codex",
+  "scope": "first_working_implementation",
+  "overall_status": "pass",
+  "checks": {
+    "markdown_front_matter": "pass",
+    "copyright_headers": "pass",
+    "governed_repo_structure": "pass",
+    "docs_folder_present": "pass",
+    "local_env_defaults_present": "pass",
+    "compliance_manifest_pattern": "pass",
+    "repo_contract_tests": "pass",
+    "end_to_end_workflow_test": "pass",
+    "sample_run_execution": "pass"
+  },
+  "exceptions": [],
+  "evidence": {
+    "test_command": "python3 -m unittest discover -s tests -v",
+    "sample_run_command": "python3 scripts/run_brand_concept_builder.py --brief examples/briefs/sample_brand_brief.json --run-id sample-brand-concept",
+    "governed_paths": [
+      "docs/README.md",
+      "docs/implementation-flow.md",
+      "runs/manifests/compliance.latest.json",
+      "runs/manifests/compliance-2026-03-27T19-26-20Z.json",
+      "tests/test_repo_contracts.py",
+      "tests/test_orchestrator.py",
+      "runs/manifests/run-sample-brand-concept.json",
+      "runs/outputs/sample-brand-concept/concept_package.md"
+    ],
+    "python_version": "3.9.6"
+  }
+}

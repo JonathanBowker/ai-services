@@ -1,0 +1,19 @@
+grounding_map:
+  - item_id: paris-travel-archetypes-v1
+    item_type: archetype-set
+    statement: >
+      The current Paris traveler archetypes are synthetic design constructs based on internal study
+      reasoning rather than direct external grounding.
+    grounding_status: inferred
+    source_ids:
+      - acfe-2024-report-to-the-nations
+      - acca-research-report-series
+    extract_ids:
+      - paris-study-example-nonapplicable-acfe
+    confidence: low
+    action: >
+      Do not present the archetypes as externally validated. Ground them with travel-relevant
+      reports, behavioral data, or direct fieldwork before making stronger claims.
+    notes: >
+      The registered example sources are intentionally non-applicable to this topic, which shows why
+      topic fit matters in grounded research mode.

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Secondary Source Register",
+  "type": "object",
+  "required": ["secondary_source_register"],
+  "properties": {
+    "secondary_source_register": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "title",
+          "organization",
+          "publication_date",
+          "source_type",
+          "access_type",
+          "audience_or_scope",
+          "methodology_summary",
+          "relevance",
+          "study_applicability",
+          "url",
+          "file_ref",
+          "notes"
+        ],
+        "properties": {
+          "source_id": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "title": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "organization": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "publication_date": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "source_type": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "access_type": { "type": "string" },
+          "audience_or_scope": { "type": "string" },
+          "methodology_summary": { "type": "string" },
+          "relevance": { "type": "string" },
+          "study_applicability": { "type": "string" },
+          "url": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "file_ref": { "anyOf": [{ "type": "string" }, { "type": "null" }] },
+          "notes": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}

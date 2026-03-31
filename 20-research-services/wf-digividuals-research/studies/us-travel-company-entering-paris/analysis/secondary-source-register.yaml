@@ -1,0 +1,47 @@
+secondary_source_register:
+  - source_id: acfe-2024-report-to-the-nations
+    title: "Occupational Fraud 2024: A Report to the Nations"
+    organization: Association of Certified Fraud Examiners
+    publication_date: "2024"
+    source_type: report
+    access_type: public
+    audience_or_scope: >
+      Global occupational fraud cases reported by ACFE survey respondents. The source covers fraud
+      patterns and case characteristics rather than travel demand or destination choice.
+    methodology_summary: >
+      Register the ACFE methodology, survey scope, and usable response count before using the
+      source to ground any fraud-domain assumptions in a future study.
+    relevance: >
+      Relevant only if this study later expands into fraud-risk, trust, governance, or compliance
+      considerations for travel operators. It is not directly relevant to Paris travel demand.
+    study_applicability: >
+      Can support domain benchmarking in adjacent fraud or governance studies, but cannot directly
+      support claims about US travelers booking Paris trips.
+    url: https://legacy.acfe.com/report-to-the-nations/2024/
+    file_ref: null
+    notes: >
+      Included as an example of how to register a credible secondary source. This source should not
+      be used to justify traveler segments or booking behavior in this Paris study.
+  - source_id: acca-research-report-series
+    title: ACCA Research Report Series
+    organization: ACCA
+    publication_date: null
+    source_type: report-series
+    access_type: public
+    audience_or_scope: >
+      Official ACCA research publications covering accounting, finance, governance, and related
+      professional topics. Scope depends on the specific report used.
+    methodology_summary: >
+      For any specific ACCA report used, record the individual report methodology, sample, and
+      limitation details rather than relying on the series description alone.
+    relevance: >
+      Relevant as a workflow example and potentially useful in finance, governance, or profession
+      studies. Not directly relevant to Paris travel demand without a tightly matched report.
+    study_applicability: >
+      Use only when a specific ACCA report materially matches the study topic. The series itself
+      does not ground claims about US leisure travel to Paris.
+    url: https://www.accaglobal.com/us/en/technical-activities/academic-research/research-report-series.html
+    file_ref: null
+    notes: >
+      This entry is illustrative. Add the exact ACCA report actually used before grounding any
+      study artefact with it.

@@ -1,0 +1,11 @@
+coded_themes:
+  - code: null
+    theme: null
+    description: >
+      Describe the analytical meaning of the code or theme.
+    evidence:
+      - participant_id: null
+        quote_id: null
+        note: null
+    notes: >
+      Explain ambiguity, overlaps, or caveats in coding.

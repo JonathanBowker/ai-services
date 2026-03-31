@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-03-31T08:53:54Z",
+  "checks_performed": [
+    {
+      "details": {
+        "missing_paths": []
+      },
+      "evidence": [
+        "/Users/jbb/AI-Services/60-agent-services/svc-contextual-risk-assessor"
+      ],
+      "name": "repo_structure_and_required_paths",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "invalid_markdown_files": []
+      },
+      "evidence": [
+        "README.md",
+        "AGENTS.md",
+        "docs/index.md"
+      ],
+      "name": "documentation_front_matter",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 0,
+        "output_preview": "test_bootstrap_assessment_creates_required_artifacts (test_assessment_scaffold.AssessmentScaffoldTests)\nBootstrap should create the governed workspace and manifest files. ... ok\ntest_initialize_assessment_with_intake_copies_supported_files (test_assessment_scaffold.AssessmentScaffoldTests)\nStage 0A intake should copy supported files and reject unsupported ones. ... Rejected input file photo.png due to unsupported extension\nok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.010s\n\nOK\n"
+      },
+      "evidence": [
+        "python3 -m unittest discover -s 60-agent-services/svc-contextual-risk-assessor/tests -v"
+      ],
+      "name": "automated_verification_suite",
+      "status": "passed"
+    },
+    {
+      "details": {
+        "exit_code": 0,
+        "output_preview": "assessment initialized with intake: compliance-cron\naccepted files: 2\nrejected files: 0\nintake manifest: /Users/jbb/AI-Services/60-agent-services/svc-contextual-risk-assessor/runs/checkpoints/compliance-cron/intake/manifest.json\nnext step: implement or invoke stage 0B normalization\n\n2026-03-31 09:53:54,300 INFO Initialized assessment scaffold assessment_id=compliance-cron\n2026-03-31 09:53:54,300 INFO Run manifest written to /Users/jbb/AI-Services/60-agent-services/svc-contextual-risk-assessor/runs/manifests/compliance-cron.json\n2026-03-31 09:53:54,301 INFO Accepted input file biq.txt\n2026-03-31 09:53:54,301 INFO Accepted input file cip.txt\n"
+      },
+      "evidence": [
+        "python3 60-agent-services/svc-contextual-risk-assessor/scripts/run_assessment.py --assessment-id compliance-cron --company-name \"Compliance Cron\" --input-dir 60-agent-services/svc-contextual-risk-assessor/data/inputs/compliance-smoke --verbose"
+      ],
+      "name": "operator_smoke_run_1",
+      "status": "passed"
+    }
+  ],
+  "evidence_paths": [
+    "compliance.latest.json",
+    "runs/manifests/compliance.latest.json",
+    "runs/manifests/compliance-2026-03-31T08-53-54Z.json"
+  ],
+  "exceptions_or_known_gaps": [],
+  "notes": [],
+  "overall_status": "compliant",
+  "performer": "codex-local",
+  "repo_name": "svc-contextual-risk-assessor",
+  "scope_status": "local-cron-smoke"
+}

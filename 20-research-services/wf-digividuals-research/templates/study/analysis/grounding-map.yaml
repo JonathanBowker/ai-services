@@ -1,0 +1,15 @@
+grounding_map:
+  - item_id: null
+    item_type: null
+    statement: >
+      State the assumption, hypothesis, segment description, message, or recommendation being grounded.
+    grounding_status: null
+    source_ids:
+      - null
+    extract_ids:
+      - null
+    confidence: null
+    action: >
+      State whether the item can be used, should be revised, or needs direct fieldwork.
+    notes: >
+      Record why this item is sufficiently grounded or where the remaining gaps are.

@@ -1,0 +1,11 @@
+segment_comparisons:
+  - comparison_id: null
+    segments:
+      - null
+      - null
+    dimensions:
+      - null
+    evidence_refs:
+      - null
+    notes: >
+      Compare segments only on dimensions supported by evidence or explicit design rationale.

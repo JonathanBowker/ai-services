@@ -1,0 +1,126 @@
+{
+  "type": "object",
+  "required": [
+    "document_id",
+    "overall_score",
+    "text_fidelity_score",
+    "image_placement_score",
+    "structure_score",
+    "issues"
+  ],
+  "properties": {
+    "document_id": { "type": "string" },
+    "overall_score": { "type": "number" },
+    "text_fidelity_score": { "type": "number" },
+    "image_placement_score": { "type": "number" },
+    "structure_score": { "type": "number" },
+    "issues": { "type": "array" },
+    "token_usage": {
+      "type": "object",
+      "required": [
+        "input_tokens",
+        "cached_input_tokens",
+        "output_tokens",
+        "reasoning_tokens",
+        "total_tokens"
+      ],
+      "properties": {
+        "input_tokens": { "type": "integer" },
+        "cached_input_tokens": { "type": "integer" },
+        "output_tokens": { "type": "integer" },
+        "reasoning_tokens": { "type": "integer" },
+        "total_tokens": { "type": "integer" }
+      }
+    },
+    "token_usage_by_stage": {
+      "type": "object",
+      "properties": {
+        "stage_3_extraction": {
+          "type": "object",
+          "required": [
+            "input_tokens",
+            "cached_input_tokens",
+            "output_tokens",
+            "reasoning_tokens",
+            "total_tokens"
+          ],
+          "properties": {
+            "input_tokens": { "type": "integer" },
+            "cached_input_tokens": { "type": "integer" },
+            "output_tokens": { "type": "integer" },
+            "reasoning_tokens": { "type": "integer" },
+            "total_tokens": { "type": "integer" }
+          }
+        },
+        "stage_4_categorisation": {
+          "type": "object",
+          "required": [
+            "input_tokens",
+            "cached_input_tokens",
+            "output_tokens",
+            "reasoning_tokens",
+            "total_tokens"
+          ],
+          "properties": {
+            "input_tokens": { "type": "integer" },
+            "cached_input_tokens": { "type": "integer" },
+            "output_tokens": { "type": "integer" },
+            "reasoning_tokens": { "type": "integer" },
+            "total_tokens": { "type": "integer" }
+          }
+        },
+        "stage_11_entity_extraction": {
+          "type": "object",
+          "required": [
+            "input_tokens",
+            "cached_input_tokens",
+            "output_tokens",
+            "reasoning_tokens",
+            "total_tokens"
+          ],
+          "properties": {
+            "input_tokens": { "type": "integer" },
+            "cached_input_tokens": { "type": "integer" },
+            "output_tokens": { "type": "integer" },
+            "reasoning_tokens": { "type": "integer" },
+            "total_tokens": { "type": "integer" }
+          }
+        }
+      }
+    },
+    "graph_validation": {
+      "type": "object",
+      "required": [
+        "score",
+        "issues",
+        "metrics"
+      ],
+      "properties": {
+        "score": { "type": "number" },
+        "issues": { "type": "array" },
+        "metrics": {
+          "type": "object",
+          "required": [
+            "node_count",
+            "policy_reference_count",
+            "duplicate_node_id_count",
+            "duplicate_policy_reference_count",
+            "missing_policy_reference_count",
+            "unreferenced_policy_node_count",
+            "overlong_summary_field_count"
+          ],
+          "properties": {
+            "node_count": { "type": "integer" },
+            "policy_reference_count": { "type": "integer" },
+            "duplicate_node_id_count": { "type": "integer" },
+            "duplicate_policy_reference_count": { "type": "integer" },
+            "missing_policy_reference_count": { "type": "integer" },
+            "unreferenced_policy_node_count": { "type": "integer" },
+            "overlong_summary_field_count": { "type": "integer" }
+          }
+        }
+      }
+    },
+    "estimated_openai_cost_usd": { "type": "number" }
+  }
+}

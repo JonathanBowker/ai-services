@@ -1,0 +1,58 @@
+{
+  "assessment_id": "compliance-cron",
+  "company_name": "Compliance Cron",
+  "config": {
+    "human_checkpoint": "end_only",
+    "log_level": "INFO",
+    "log_to_file": true,
+    "models": {
+      "agent_1": "gpt-5-mini",
+      "agent_3": "gpt-5",
+      "agent_5": "gpt-5",
+      "agent_6": "gpt-5-mini"
+    },
+    "research_provider": "openai-web-search",
+    "storage_root": "/Users/jbb/AI-Services/60-agent-services/svc-contextual-risk-assessor/runs",
+    "tier_shift_auto_rerun": true
+  },
+  "created_at": "2026-03-31T08:53:54Z",
+  "current_stage": "0A",
+  "expected_outputs": [
+    "contextual_risk_narrative_investor.md",
+    "contextual_risk_narrative_portfolio.md",
+    "gap_analysis_matrix_investor.md",
+    "gap_analysis_matrix_portfolio.md",
+    "risk_register_investor.md",
+    "risk_register_portfolio.md",
+    "action_plan_investor.md",
+    "action_plan_portfolio.md"
+  ],
+  "input_summary": {
+    "accepted_count": 2,
+    "rejected_count": 0,
+    "source_dir": "/Users/jbb/AI-Services/60-agent-services/svc-contextual-risk-assessor/data/inputs/compliance-smoke"
+  },
+  "intake_manifest_path": "runs/checkpoints/compliance-cron/intake/manifest.json",
+  "notes": "",
+  "paths": {
+    "assumptions_log_path": "runs/checkpoints/compliance-cron/assumptions_log.md",
+    "checkpoint_dir": "runs/checkpoints/compliance-cron",
+    "intake_dir": "runs/checkpoints/compliance-cron/intake",
+    "log_dir": "runs/logs/compliance-cron",
+    "manifest_path": "runs/manifests/compliance-cron.json",
+    "output_dir": "runs/outputs/compliance-cron",
+    "pipeline_log_path": "runs/logs/compliance-cron/pipeline.log",
+    "runs_root": "runs",
+    "status_path": "runs/checkpoints/compliance-cron/status.json"
+  },
+  "repo": "svc-contextual-risk-assessor",
+  "stage_directories": [
+    "intake",
+    "normalized",
+    "categorized",
+    "extracted",
+    "osint",
+    "calibration"
+  ],
+  "status": "intake_completed"
+}

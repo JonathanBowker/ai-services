@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Segmentation Analysis",
+  "type": "object",
+  "required": ["segmentation_analysis"],
+  "properties": {
+    "segmentation_analysis": {
+      "type": "object",
+      "required": ["title", "approach", "audience", "justification", "considerations"],
+      "properties": {
+        "title": { "type": "string" },
+        "approach": { "type": "string" },
+        "audience": { "type": "string" },
+        "justification": { "type": "string" },
+        "considerations": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

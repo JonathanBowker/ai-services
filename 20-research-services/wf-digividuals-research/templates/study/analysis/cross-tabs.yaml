@@ -1,0 +1,12 @@
+cross_tabs:
+  - table_id: null
+    rows_variable: null
+    columns_variable: null
+    sample_size: null
+    cells:
+      - row_value: null
+        column_value: null
+        value: null
+        unit: null
+    notes: >
+      Record base sizes, filters, and any instability or interpretation concerns here.

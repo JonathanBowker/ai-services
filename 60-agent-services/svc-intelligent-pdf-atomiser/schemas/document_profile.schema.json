@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "required": [
+    "document_id",
+    "source_filename",
+    "file_size_kb",
+    "pdf_version",
+    "page_count",
+    "has_extractable_images",
+    "has_embedded_images",
+    "is_scanned"
+  ],
+  "properties": {
+    "document_id": { "type": "string" },
+    "source_filename": { "type": "string" },
+    "file_size_kb": { "type": "number" },
+    "pdf_version": { "type": "string" },
+    "page_count": { "type": "integer" },
+    "has_extractable_images": { "type": "boolean" },
+    "has_embedded_images": { "type": "boolean" },
+    "is_scanned": { "type": "boolean" }
+  }
+}

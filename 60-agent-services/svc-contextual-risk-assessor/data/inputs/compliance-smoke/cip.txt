@@ -1,0 +1,5 @@
+Sample CIP for compliance smoke run.
+Company: Compliance Cron Holdings
+Operating countries: Kenya
+Headcount: 24
+Funding stage: Series A

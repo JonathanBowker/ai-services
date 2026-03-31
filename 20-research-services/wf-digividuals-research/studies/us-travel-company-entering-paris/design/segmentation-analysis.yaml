@@ -1,0 +1,20 @@
+segmentation_analysis:
+  title: "US Travel Company Entering Paris Segmentation Analysis"
+  approach: >
+    Segment US travelers considering Paris primarily by trip intent, planning style, budget
+    flexibility, familiarity with Paris, and desired level of trip support rather than by
+    demographics alone. This should reveal where the company can create differentiated value in the
+    traveler journey.
+  audience: >
+    US-based travelers considering or booking Paris trips, with attention to first-time visitors,
+    repeat visitors, high-support planners, self-directed planners, premium experience seekers, and
+    travelers comparing Paris against alternative European destinations.
+  justification: >
+    Growth decisions depend on identifying where traveler needs, willingness to pay, and booking
+    frictions differ in meaningful ways. Behavioral and trip-context segmentation is more likely
+    than demographic segmentation to expose unmet needs around itinerary planning, trust, local
+    access, convenience, and booking confidence.
+  considerations:
+    - Clarify whether the initial offer targets leisure, business, or blended travel before fixing segment priorities.
+    - Avoid assuming that first-time visitors are always the highest-need or highest-value segment.
+    - Distinguish clearly between US customer demand segments and any Paris-based partner interviews used only for supply-side context.

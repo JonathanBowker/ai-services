@@ -1,0 +1,17 @@
+.venv/
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+runs/checkpoints/*
+!runs/checkpoints/.gitkeep
+runs/logs/*
+!runs/logs/.gitkeep
+runs/outputs/*
+!runs/outputs/.gitkeep
+runs/manifests/run-*.json
+

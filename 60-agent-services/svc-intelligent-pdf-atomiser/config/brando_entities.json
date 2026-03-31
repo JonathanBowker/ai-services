@@ -1,0 +1,96 @@
+{
+  "entities": {
+    "logo": {
+      "aliases": ["logos", "wordmark", "logo-mark", "logomark"],
+      "group": "visual",
+      "linked_class": "Brando:VisualIdentity",
+      "linked_property": "brando:logo"
+    },
+    "typography": {
+      "aliases": ["type", "typeface", "font", "fonts"],
+      "group": "visual",
+      "linked_class": "Brando:VisualIdentity",
+      "linked_property": "brando:typography"
+    },
+    "iconography": {
+      "aliases": ["icon", "icons", "icon-set"],
+      "group": "visual",
+      "linked_class": "Brando:VisualIdentity",
+      "linked_property": "brando:iconography"
+    },
+    "color-palette": {
+      "aliases": ["colour", "colors", "colours", "palette", "brand-colours"],
+      "group": "visual",
+      "linked_class": "Brando:VisualIdentity",
+      "linked_property": "brando:colourPalette"
+    },
+    "tone-of-voice": {
+      "aliases": ["voice", "verbal-guideline", "tone"],
+      "group": "verbal",
+      "linked_class": "Brando:VerbalIdentity",
+      "linked_property": "brando:toneOfVoice"
+    },
+    "imagery-style": {
+      "aliases": ["photography", "imagery", "image-style", "visual-style"],
+      "group": "visual",
+      "linked_class": "Brando:VisualIdentity",
+      "linked_property": "brando:imageryStyles"
+    },
+    "layout-rule": {
+      "aliases": ["layout", "layout-guideline"],
+      "group": "policy",
+      "linked_class": "brando:Policy",
+      "linked_property": "brando:hasPolicy"
+    },
+    "graphic-language": {
+      "aliases": ["graphics", "graphic-system"],
+      "group": "policy",
+      "linked_class": "brando:Policy",
+      "linked_property": "brando:hasPolicy"
+    },
+    "must-do": {
+      "aliases": ["mustdo", "required", "always-do"],
+      "group": "policy",
+      "linked_class": "brando:Policy",
+      "linked_property": "brando:hasPolicy"
+    },
+    "must-not-do": {
+      "aliases": ["must-not", "mustnot", "mustnotdo", "do-not", "dont"],
+      "group": "policy",
+      "linked_class": "brando:Policy",
+      "linked_property": "brando:hasPolicy"
+    },
+    "recommended": {
+      "aliases": ["recommendation", "best-practice", "should-do"],
+      "group": "policy",
+      "linked_class": "brando:Policy",
+      "linked_property": "brando:hasPolicy"
+    },
+    "prohibited": {
+      "aliases": ["forbidden", "not-allowed", "dos-and-donts", "do-and-dont"],
+      "group": "policy",
+      "linked_class": "brando:Policy",
+      "linked_property": "brando:hasPolicy"
+    },
+    "brand-essence": {
+      "aliases": ["tagline", "brand-promise", "essence"],
+      "group": "verbal"
+    },
+    "brand-story": {
+      "aliases": ["narrative", "story"],
+      "group": "verbal"
+    },
+    "logo-lockups": {
+      "aliases": ["lockups", "logo-lockup"],
+      "group": "visual"
+    },
+    "logo-primary-lockup": {
+      "aliases": ["primary-lockup"],
+      "group": "visual"
+    },
+    "logo-clearspace": {
+      "aliases": ["clearspace", "logo-clear-space"],
+      "group": "policy"
+    }
+  }
+}

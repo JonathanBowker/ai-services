@@ -1,0 +1,12 @@
+insights:
+  - insight_id: null
+    statement: >
+      Add an evidence-backed insight here.
+    evidence_refs:
+      - null
+    interpretation: >
+      Explain how the evidence supports the insight and where uncertainty remains.
+    recommendation: >
+      Add an optional action or implication, clearly separated from the observed evidence.
+    notes: >
+      Use notes for caveats, scope limits, or unresolved questions.

@@ -1,0 +1,60 @@
+name: Compliance - All Governed Repos
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "13 4 * * 1"
+
+jobs:
+  compliance:
+    strategy:
+      fail-fast: false
+      matrix:
+        repo:
+          - repo_name: wf-digividuals-research
+            repo_path: 20-research-services/wf-digividuals-research
+            install_command: python3 -m pip install -r 20-research-services/wf-digividuals-research/requirements.txt
+            verification_command: python3 -m unittest discover -s 20-research-services/wf-digividuals-research/tests -v
+            smoke_commands: |
+              cd 20-research-services/wf-digividuals-research && python3 scripts/validate-repo.py
+              cd 20-research-services/wf-digividuals-research && python3 scripts/render-report-bundle.py us-travel-company-entering-paris
+          - repo_name: svc-image-metadata-builder
+            repo_path: 40-computer-vision-services/svc-image-metadata-builder
+            install_command: python3 -m pip install -r 40-computer-vision-services/svc-image-metadata-builder/requirements.txt
+            verification_command: python3 -m unittest discover -s 40-computer-vision-services/svc-image-metadata-builder/tests -v
+            smoke_commands: |
+              cd 40-computer-vision-services/svc-image-metadata-builder && python3 scripts/01.batch_extract_full_metadata.py --batch 001
+              cd 40-computer-vision-services/svc-image-metadata-builder && python3 scripts/02.batch_transform_metadata.py --batch 001 --no-combined
+          - repo_name: svc-virtual-photographer
+            repo_path: 40-computer-vision-services/svc-virtual-photographer
+            install_command: python3 -m pip install -r 40-computer-vision-services/svc-virtual-photographer/requirements.txt
+            verification_command: python3 -m unittest discover -s 40-computer-vision-services/svc-virtual-photographer/tests -v
+            smoke_commands: |
+              cd 40-computer-vision-services/svc-virtual-photographer && python3 scripts/run_virtual_photographer.py --brief examples/briefs/sample_editorial_shoot.yaml --run-id compliance-cron
+          - repo_name: svc-brand-concept-builder
+            repo_path: 50-operating-model-services/svc-brand-concept-builder
+            install_command: python3 -m pip install -r 50-operating-model-services/svc-brand-concept-builder/requirements.txt
+            verification_command: python3 -m unittest discover -s 50-operating-model-services/svc-brand-concept-builder/tests -v
+            smoke_commands: |
+              cd 50-operating-model-services/svc-brand-concept-builder && python3 scripts/run_brand_concept_builder.py --brief examples/briefs/sample_brand_brief.json --run-id compliance-cron
+          - repo_name: svc-contextual-risk-assessor
+            repo_path: 60-agent-services/svc-contextual-risk-assessor
+            install_command: python3 -m pip install -r 60-agent-services/svc-contextual-risk-assessor/requirements.txt
+            verification_command: python3 -m unittest discover -s 60-agent-services/svc-contextual-risk-assessor/tests -v
+            smoke_commands: |
+              cd 60-agent-services/svc-contextual-risk-assessor && python3 scripts/run_assessment.py --assessment-id compliance-cron --company-name "Compliance Cron" --input-dir data/inputs/compliance-smoke --verbose
+          - repo_name: svc-intelligent-pdf-atomiser
+            repo_path: 60-agent-services/svc-intelligent-pdf-atomiser
+            install_command: python3 -m pip install -r 60-agent-services/svc-intelligent-pdf-atomiser/requirements.txt
+            verification_command: python3 -m unittest discover -s 60-agent-services/svc-intelligent-pdf-atomiser/tests -v
+            smoke_commands: |
+              cd 60-agent-services/svc-intelligent-pdf-atomiser && python3 scripts/run_pdf_workflow.py --input examples/2024-Report-to-the-Nations.pdf --job-id compliance-cron --end-stage 1 --verbose
+    uses: ./.github/workflows/reusable-repo-compliance.yml
+    with:
+      repo_name: ${{ matrix.repo.repo_name }}
+      repo_path: ${{ matrix.repo.repo_path }}
+      install_command: ${{ matrix.repo.install_command }}
+      verification_command: ${{ matrix.repo.verification_command }}
+      smoke_commands: ${{ matrix.repo.smoke_commands }}
+      performer: github-actions
+      scope_status: scheduled-compliance

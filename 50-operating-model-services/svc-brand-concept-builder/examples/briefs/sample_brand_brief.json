@@ -1,0 +1,41 @@
+{
+  "project_name": "Northstar Coffee Subscription",
+  "client_name": "Northstar Coffee",
+  "category": "Direct-to-consumer coffee subscription",
+  "objective": "Launch a brand concept for a premium but approachable home coffee subscription.",
+  "audience": [
+    "Urban professionals who care about quality but need simplicity.",
+    "Home coffee enthusiasts who want ritual without pretension."
+  ],
+  "problem_statement": "The category feels crowded with polished sameness, so the brand needs a clearer reason to matter in daily life.",
+  "brand_truths": [
+    "Ethically sourced beans with barista-curated deliveries",
+    "Flexible subscription management",
+    "A product that upgrades everyday routine"
+  ],
+  "competitive_context": [
+    "Blue Bottle",
+    "Pact",
+    "Square Mile"
+  ],
+  "deliverables": [
+    "Brand concept package",
+    "Messaging pillars",
+    "Launch platform line"
+  ],
+  "constraints": [
+    "Avoid elitist or overly insider coffee language.",
+    "The concept must work across web, email, and packaging."
+  ],
+  "desired_tone": [
+    "Confident",
+    "Warm",
+    "Cultured",
+    "Inviting"
+  ],
+  "assumptions": [
+    "The audience sees coffee as both product and daily ritual.",
+    "Credibility matters as much as emotional appeal."
+  ],
+  "notes": "Prioritize a UK audience and avoid aesthetics that feel luxury-only."
+}
